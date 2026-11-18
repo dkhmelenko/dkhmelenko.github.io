@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<main id="main" class="professional-main">
+  <article class="professional-page{% if page.home %} professional-home{% endif %}">
+    {% unless page.home %}
+    <header class="page-intro">
+      {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow | escape }}</p>{% endif %}
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.description %}<p class="page-deck">{{ page.description | escape }}</p>{% endif %}
+    </header>
+    {% endunless %}
+    <div class="professional-content">{{ content }}</div>
+  </article>
+</main>

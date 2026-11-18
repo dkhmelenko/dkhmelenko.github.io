@@ -1,0 +1,8 @@
+[
+  {"id":"public-speaking-guide","title":"Public Speaking Guide","kind":"Guide","description":"Make your speech memorable.","image":"/img/portfolio/public-speaking-guide-thumbnail.png","url":"https://dkhmelenko.gumroad.com/l/public_speaking_guide","action":"View guide"},
+  {"id":"interview-preparation","title":"Interview Preparation","kind":"Template","description":"Tips for your next technical interview.","image":"/img/portfolio/interview-preparation-template-thumbnail.png","url":"https://dkhmelenko.gumroad.com/l/interview_preparation_template","action":"View template"},
+  {"id":"aws-essentials","title":"AWS Essentials","kind":"Book","description":"The basics to launch your first cloud application.","image":"/img/portfolio/aws-essentials-thumbnail.png","url":"https://www.amazon.com/dp/B0BCHCYQWR/","action":"View book"},
+  {"id":"aws-starter-template","title":"AWS Starter Template","kind":"Template","description":"A guide to basic AWS cloud services.","image":"/img/portfolio/aws-starter-template-thumbnail.jpg","url":"https://dkhmelenko.gumroad.com/l/aws-starter-template","action":"View template"},
+  {"id":"unlock-the-code","title":"Unlock the Code","kind":"Book","description":"A growth book for software developers.","image":"/img/portfolio/unlock-the-code-thumbnail.png","url":"https://www.amazon.com/dp/B098LNMFCJ","action":"View book"},
+  {"id":"practical-git","title":"Practical Git","kind":"Course","description":"Learn Git with no previous experience.","image":"/img/portfolio/practical-git-thumbnail.jpg","url":"https://www.udemy.com/course/practical-git-for-absolute-beginners/","action":"View course"}
+]

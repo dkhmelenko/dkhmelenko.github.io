@@ -1,0 +1,11 @@
+---
+layout: profile
+---
+<p class="entry-meta">{{ page.event | escape }} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>{% if page.location %} · {{ page.location | escape }}{% endif %}</p>
+<div class="reading-content">{{ content }}</div>
+<div class="action-links">
+  {% if page.slides %}<a class="button button-primary" href="{{ page.slides | escape }}">View slides</a>{% endif %}
+  {% if page.event_url %}<a class="button button-secondary" href="{{ page.event_url | escape }}">Conference details</a>{% endif %}
+  {% if page.recording %}<a class="button button-secondary" href="{{ page.recording | escape }}">Watch recording</a>{% endif %}
+</div>
+<p class="back-link"><a href="{{ '/talks/' | relative_url }}">All talks & conferences</a></p>

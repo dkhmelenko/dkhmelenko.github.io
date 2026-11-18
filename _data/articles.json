@@ -1,0 +1,84 @@
+[
+  {
+    "id": "115364dff89f",
+    "title": "Six Things I learned About AI while Preparing for AWS Certification",
+    "date": "2026-06-26",
+    "url": "https://levelup.gitconnected.com/six-things-i-learned-about-ai-while-preparing-for-aws-certification-115364dff89f",
+    "excerpt": "Lessons from AWS AI Practitioner preparation, covering prompting, model training, responsible AI, and choosing an approach for the problem.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "6223e938963b",
+    "title": "Designing Systems and Teams For Failure",
+    "date": "2025-12-30",
+    "url": "https://levelup.gitconnected.com/designing-systems-and-teams-for-failure-6223e938963b",
+    "excerpt": "How everyday engineering practices can prepare a team to respond when production systems fail.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "2a2a96d0cc8c",
+    "title": "Hidden Truth Why Identity Management Is Not Easy",
+    "date": "2025-07-11",
+    "url": "https://levelup.gitconnected.com/hidden-truth-why-identity-management-is-not-easy-2a2a96d0cc8c",
+    "excerpt": "Why modern identity systems require more than a login form, from authentication features to protecting customer data.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "67388b586710",
+    "title": "Three Steps To Make Engineering in Startup Rock Solid",
+    "date": "2025-03-17",
+    "url": "https://levelup.gitconnected.com/three-steps-to-make-engineering-in-startup-rock-solid-67388b586710",
+    "excerpt": "Practical ways to improve software engineering as a startup grows.",
+    "image": "https://cdn-images-1.medium.com/max/2600/1*HNoTQ4_sys2WIWnyFpzzeg.jpeg",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "4bbbf75a770d",
+    "title": "What Is the Problem with Python?",
+    "date": "2024-12-17",
+    "url": "https://levelup.gitconnected.com/what-is-the-problem-with-python-4bbbf75a770d",
+    "excerpt": "A look at Python’s practical tradeoffs and the challenges to consider when choosing it for a project.",
+    "image": "https://cdn-images-1.medium.com/max/2600/1*G0nlq3uvCo8muP5u1Lk_6Q.jpeg",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "157a35b2175b",
+    "title": "Avoid These Common Pitfalls in Background Task",
+    "date": "2024-11-25",
+    "url": "https://levelup.gitconnected.com/avoid-these-common-pitfalls-in-background-task-157a35b2175b",
+    "excerpt": "Practical considerations for asynchronous jobs, including the mistakes that can surface when passing work to a background worker.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "966f7a3dc356",
+    "title": "How to Setup Monitoring In the Right Way",
+    "date": "2024-10-15",
+    "url": "https://levelup.gitconnected.com/how-to-setup-monitoring-in-the-right-way-966f7a3dc356",
+    "excerpt": "Choosing useful monitoring signals so engineers can understand a feature's health after deployment.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "04c3a13fd614",
+    "title": "These Design Patterns Will Cover 90% Needs",
+    "date": "2024-09-04",
+    "url": "https://levelup.gitconnected.com/these-design-patterns-will-cover-90-needs-04c3a13fd614",
+    "excerpt": "A focused look at familiar design patterns and the situations where they help keep application code maintainable.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "de95088a83b8",
+    "title": "Elevate Your SQL Skills With These Commands",
+    "date": "2024-07-09",
+    "url": "https://levelup.gitconnected.com/elevate-your-sql-skills-with-these-commands-de95088a83b8",
+    "excerpt": "SQL techniques for developers who want to explore data and build more useful summaries.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "349ee403c7dd",
+    "title": "How To Avoid Flaky Tests",
+    "date": "2024-05-28",
+    "url": "https://levelup.gitconnected.com/how-to-avoid-flaky-tests-349ee403c7dd",
+    "excerpt": "Common causes of inconsistent tests, beginning with ordering assumptions that make otherwise simple checks unreliable.",
+    "publication": "Level Up Coding"
+  }
+]

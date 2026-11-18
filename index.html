@@ -1,20 +1,33 @@
 ---
-layout: default
+layout: profile
+home: true
+title: "Dmytro Khmelenko — Tech lead & software engineer"
 ---
-
-<div class="home">
-
-  <h1>Posts</h1>
-
-  <ul class="posts">
-    {% for post in site.posts %}
-      <li>
-        <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
-        <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-      </li>
-    {% endfor %}
-  </ul>
-
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
-
-</div>
+<span id="page-top"></span>
+<section class="intro-hero" aria-labelledby="intro-title">
+  <div>
+    <p class="eyebrow">Tech lead · Software engineer · Author</p>
+    <h1 id="intro-title">Reliable systems.<br>Stronger teams.<br><span>Shared knowledge.</span></h1>
+    <p class="hero-description">I'm Dmytro Khmelenko, a hands-on tech lead and software engineer with over 15 years of experience. I work on payments and platform at Preply, and share what I learn through writing, teaching, and speaking.</p>
+    <div class="action-links"><a class="button button-primary" href="{{ '/about/' | relative_url }}">More about me</a><a class="button button-secondary" href="mailto:{{ site.email }}">Get in touch</a></div>
+  </div>
+  <figure class="hero-portrait"><img src="{{ '/img/profile_sq.jpg' | relative_url }}" alt="Dmytro Khmelenko" width="320" height="320"><figcaption>Building, learning, and sharing.</figcaption></figure>
+</section>
+<section class="focus-section" aria-labelledby="focus-title">
+  <div class="section-heading"><p class="eyebrow">How I work</p><h2 id="focus-title">Engineering beyond the code.</h2></div>
+  <div class="focus-grid">
+    <div><h3>Systems you can rely on</h3><p>Backend engineering, payment workflows, and the architecture that keeps applications secure and dependable.</p></div>
+    <div><h3>Technical leadership</h3><p>Practical engineering decisions, continuous improvement, and mentoring engineers as they grow.</p></div>
+    <div><h3>Knowledge put to work</h3><p>Lessons from real engineering challenges, shared through conference talks, articles, books, and courses.</p></div>
+  </div>
+</section>
+<section class="home-section" aria-labelledby="talks-title">
+  <div class="section-heading section-heading-inline"><div><p class="eyebrow">On stage</p><h2 id="talks-title">Talks & conferences</h2></div><a href="{{ '/talks/' | relative_url }}">All appearances</a></div>
+  {% include talk-list.html limit=2 heading='h3' %}
+</section>
+<section class="home-section" aria-labelledby="articles-title">
+  <div class="section-heading section-heading-inline"><div><p class="eyebrow">From the notebook</p><h2 id="articles-title">Recent articles</h2></div><a href="{{ '/articles/' | relative_url }}">All articles</a></div>
+  {% include article-list.html limit=3 heading='h3' %}
+</section>
+<section id="portfolio" class="resource-band" aria-labelledby="products-title"><p class="eyebrow">Keep learning</p><h2 id="products-title">Practical resources for engineers.</h2><p>Books, courses, and templates covering cloud engineering, developer growth, and communicating your ideas.</p><a class="button button-secondary" href="{{ '/products/' | relative_url }}">Explore products</a></section>
+<section id="services" class="home-section contact-section"><div><p class="eyebrow">Work together</p><h2>Have an engineering challenge?</h2><p>I offer engineering, consulting, and guidance for teams and individuals.</p><a href="{{ '/services/' | relative_url }}">Explore services</a></div><div id="contact"><a class="button button-primary" href="mailto:{{ site.email }}">Get in touch</a></div></section>

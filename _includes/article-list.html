@@ -1,0 +1,12 @@
+{% assign articles = site.data.articles | sort: 'date' | reverse %}
+{% assign heading = include.heading | default: 'h2' %}
+<ol class="article-list">
+  {% for article in articles limit: include.limit %}
+  <li class="article-entry">
+    <p class="entry-meta"><time datetime="{{ article.date | escape }}">{{ article.date | date: '%B %-d, %Y' }}</time> · {{ article.publication | default: 'Medium' | escape }}</p>
+    <{{ heading }}><a href="{{ article.url | escape }}">{{ article.title | escape }}</a></{{ heading }}>
+    <p>{{ article.excerpt | escape }}</p>
+    <a class="text-link" href="{{ article.url | escape }}" aria-label="Read {{ article.title | escape }} on Medium">Read on Medium</a>
+  </li>
+  {% endfor %}
+</ol>

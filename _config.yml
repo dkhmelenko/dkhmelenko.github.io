@@ -1,61 +1,58 @@
+title: Dmytro Khmelenko
+name: Dmytro Khmelenko
+description: "Tech lead, software engineer, author, and speaker. Reliable systems, technical leadership, and shared knowledge."
 url: https://dkhmelenko.com
 baseurl: ""
-
-# Site settings
-title: ""
+locale: en-US
+timezone: Europe/Berlin
 email: d.khmelenko@gmail.com
-description: "Dmytro Khmelenko | Software Engineer. Consultant. Instructor. Speaker"
-
-
-# Team names, titles and social links
-people:
-- name: Kay Garland
-  pic: 1
-  position: Lead Designer
-  social:
-    - title: twitter
-      url: #
-    - title: facebook
-      url: #
-    - title: stack-overflow
-      url: #
-
-- name: Larry Parker
-  pic: 2
-  position: Lead Marketer
-  social:
-    - title: twitter
-      url: #
-    - title: facebook
-      url: #
-    - title: linkedin
-      url: #
-
-- name: Diana Petersen
-  pic: 3
-  position: Lead Developer
-  social:
-    - title: twitter
-      url: #
-    - title: facebook
-      url: #
-    - title: google-plus
-      url: #
-
-# Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, linkedin, etc.)
-social:
-  - title: linkedin
-    url: https://linkedin.com/in/dmytro-khmelenko
-  - title: medium
-    url: https://medium.com/@dkhmelenko
-  - title: github
-    url: http://github.com/dkhmelenko
-
-# Postal address (add as many lines as necessary)
-address:
-  - line: 3481 Melrose Place
-  - line: Beverly Hills, CA 90210
-
-# Build settings
+repository: dkhmelenko/dkhmelenko.github.io
+theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: default
 markdown: kramdown
-permalink: pretty
+permalink: /:year/:month/:day/:title/
+breadcrumbs: false
+search: false
+atom_feed:
+  hide: true
+footer:
+  links:
+    - label: LinkedIn
+      icon: fab fa-fw fa-linkedin
+      url: https://www.linkedin.com/in/dmytro-khmelenko/
+    - label: GitHub
+      icon: fab fa-fw fa-github
+      url: https://github.com/dkhmelenko
+    - label: Medium
+      icon: fab fa-fw fa-medium
+      url: https://medium.com/@dkhmelenko
+collections:
+  talks:
+    output: true
+    permalink: /talks/:path/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: profile
+      author_profile: false
+  - scope:
+      path: ""
+      type: talks
+    values:
+      layout: talk
+plugins:
+  - jekyll-include-cache
+  - jekyll-sitemap
+  - jekyll-redirect-from
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - docs
+  - scripts
+  - tests
+  - vendor
+  - .bundle
+  - .superpowers
