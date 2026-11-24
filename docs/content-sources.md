@@ -17,6 +17,8 @@ or client claims have been invented.
 
 - PyConES, November 8, 2026: official session URL above and own slides.
 - PyCon Italia, May 29, 2026: https://speakerdeck.com/dkhmelenko/securing-high-risk-django-applications-lessons-from-the-payment-domain ; official speaker directory https://2026.pycon.it/en/speakers confirms speaker/title. Exact date comes from author's deck.
+  Recording: https://www.youtube.com/watch?v=dOeHwtiZsEA . Public YouTube metadata
+  confirms the matching talk title, publisher Python Italia, and embedding allowed.
 - PyCon+Web, January 25, 2025: https://www.pyconweb.com/schedule.html ; https://www.pyconweb.com/ . Slides: https://speakerdeck.com/dkhmelenko/securing-python-web-applications . The schedule's client-rendered content is not consistently available to research tools.
 
 ## Article inventory

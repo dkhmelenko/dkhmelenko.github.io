@@ -104,7 +104,9 @@ The importer suite checks synchronization and failure behavior. The pagination
 suite builds isolated Jekyll sites for page boundaries, empty archives, equal
 dates, base paths, metadata, and cleanup after the archive shrinks. The artifact
 check checks page/navigation coverage, chronological articles, six products,
-legacy product redirects, feed XML, domain, and local links/assets. Inspect the
+legacy product redirects, feed XML, domain, and local links/assets. Talk detail
+pages' shared layout, stylesheet, content structure, and video-player
+classes/attributes are checked across the entire collection. Inspect the
 preview at desktop and phone widths when changing styles or layouts.
 
 ## GitHub Pages publishing

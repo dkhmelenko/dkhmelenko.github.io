@@ -21,10 +21,20 @@ class Page(HTMLParser):
         self.labels = set()
         self.article_urls = []
         self.in_article = False
+        self.stylesheets = []
+        self.body_classes = set()
+        self.classes = set()
+        self.frames = []
         self.feed(path.read_text())
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        classes = set(attrs.get("class", "").split())
+        self.classes.update(classes)
+        if tag == "body":
+            self.body_classes = classes
+        if tag == "iframe":
+            self.frames.append(attrs)
         if "id" in attrs:
             assert attrs["id"] not in self.ids, "Duplicate element ID: " + attrs["id"]
             self.ids.add(attrs["id"])
@@ -47,6 +57,31 @@ class Page(HTMLParser):
             self.assets.append(attrs["src"])
         if tag == "link" and attrs.get("rel") == "stylesheet":
             self.assets.append(attrs.get("href", ""))
+            self.stylesheets.append(attrs.get("href", ""))
+
+
+def verify_talk_styles(root):
+    files = sorted((root / "talks").glob("*/index.html"))
+    source = Path(__file__).resolve().parents[1]
+    assert len(files) == len(list((source / "_talks").glob("*.md"))), "Missing talk detail page"
+    required = {"professional-page", "page-intro", "professional-content",
+                "reading-content", "action-links", "back-link", "entry-meta"}
+    fingerprint = None
+    for file in files:
+        page = Page(file)
+        assert page.headings == 1, "Talk detail pages must have one main heading: " + str(file)
+        assert "layout--talk" in page.body_classes, "Talk must use the shared talk layout: " + str(file)
+        assert required <= page.classes, "Missing shared talk styling: " + str(file)
+        current = (page.stylesheets, sorted(page.body_classes))
+        if fingerprint is None:
+            fingerprint = current
+        assert current == fingerprint, "Talk detail stylesheet/layout mismatch: " + str(file)
+        for frame in page.frames:
+            assert frame.get("class") == "talk-video-player", "Video player styling mismatch: " + str(file)
+            assert frame.get("src", "").startswith("https://www.youtube-nocookie.com/embed/"), "Unexpected player source"
+            assert frame.get("loading") == "lazy" and frame.get("title"), "Missing shared player behavior"
+            assert "allowfullscreen" in frame and frame.get("referrerpolicy") == "strict-origin-when-cross-origin", "Player controls/referrer policy mismatch"
+    print("Verified shared layout, stylesheet, content structure, and player styling on {} talk detail pages.".format(len(files)))
 
 
 def verify(destination):
@@ -97,6 +132,7 @@ def verify(destination):
     assert (root / "CNAME").read_text().strip() == "dkhmelenko.com"
     ET.parse(root / "feed.xml")
     assert (root / "404.html").exists()
+    verify_talk_styles(root)
     print("Verified six public pages, article order, six products, redirects, feed, and all local HTML links/assets.")
 
 
