@@ -23,6 +23,21 @@ class VideoFrames(HTMLParser):
 
 
 class TalkArchiveTests(unittest.TestCase):
+    def test_apk_conference_note_renders_as_a_paragraph(self):
+        command = (
+            'require "jekyll"; '
+            'content = File.read(ARGV.fetch(0)).sub(/\\A---\\r?\\n.*?\\r?\\n---\\r?\\n/m, ""); '
+            'converter = Jekyll::Converters::Markdown.new(Jekyll.configuration("quiet" => true)); '
+            'puts converter.convert(content)'
+        )
+        result = subprocess.run(
+            ['bundle', 'exec', 'ruby', '-e', command, str(ROOT / '_talks/360andev-2018.md')],
+            cwd=ROOT, capture_output=True, text=True,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn('<p class="talk-context">Presented at 360|AnDev 2018 in Denver, Colorado.',
+                      result.stdout)
+
     def test_only_valid_youtube_urls_become_embed_ids(self):
         urls = [
             'https://www.youtube.com/watch?v=2uXjavuOf3A&feature=share',

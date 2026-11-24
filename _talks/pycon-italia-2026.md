@@ -11,3 +11,4 @@ summary: "Practical approaches to securing Django payment applications through r
 Payment systems face persistent attacks and strict correctness requirements. This session shares practical strategies for protecting Django applications, from architecture and data integrity to secure workflows and defenses against common vulnerabilities.
 
 Presented at PyCon Italia 2026 in Bologna.
+{: .talk-context}

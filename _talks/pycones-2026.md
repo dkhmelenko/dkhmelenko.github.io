@@ -12,3 +12,4 @@ Applications that process money need particular care. This talk explores lessons
 The session covers race conditions, fraud, administrative access, error handling, secrets management, and monitoring for abusive behavior.
 
 Delivered in English at PyConES 2026.
+{: .talk-context}

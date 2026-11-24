@@ -12,3 +12,4 @@ summary: "Practical Android sign-in techniques that reduce friction, including s
 Login is often one of the first experiences a person has with an application. This talk explores Android sign-in techniques that reduce the effort required to access an app, including Google Sign-in, Smart Lock, and the Autofill framework.
 
 Presented at Mobiconf 2019 in Kraków. The dates above are the conference dates; the recording and slide deck are linked below.
+{: .talk-context}

@@ -11,3 +11,4 @@ A conversation about my path from mobile development to backend and cloud engine
 The discussion also touches on teaching and sharing knowledge with other engineers.
 
 Published by SoftPodcast on April 9, 2024. This is the video's publication date; the recording date is not specified.
+{: .talk-context}
