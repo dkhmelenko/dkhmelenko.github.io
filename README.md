@@ -36,7 +36,10 @@ Optional `language` appears in both the archive and detail page. For a conferenc
 date range, use `date` for its first day and `end_date` for its last day. When
 only a video's publication date is known, add `date_label: Published` so the page
 does not imply that it is the recording date. Set `recording` to the YouTube watch
-URL to display the recording button.
+URL to display a responsive player on the detail page. YouTube watch URLs and
+`youtu.be` links are supported; players use `youtube-nocookie.com`, load lazily,
+allow fullscreen, and do not autoplay. A plain YouTube link remains available
+below the player. Other recording providers retain a direct recording button.
 
 Talks appear newest first. Product records contain an ID, title, kind,
 description, local image path, external URL, and action label.
