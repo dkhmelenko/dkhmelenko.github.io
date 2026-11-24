@@ -19,6 +19,8 @@ class Page(HTMLParser):
         self.heading_levels = []
         self.fields = set()
         self.labels = set()
+        self.article_urls = []
+        self.in_article = False
         self.feed(path.read_text())
 
     def handle_starttag(self, tag, attrs):
@@ -32,10 +34,15 @@ class Page(HTMLParser):
             self.heading_levels.append(int(tag[1]))
         if tag == "label":
             self.labels.add(attrs.get("for"))
+        if tag == "li" and attrs.get("class") == "article-entry":
+            self.in_article = True
         if tag in ("input", "textarea") and attrs.get("type") != "hidden":
             self.fields.add(attrs.get("id"))
         if tag == "a" and attrs.get("href"):
             self.links.append(attrs["href"])
+            if self.in_article:
+                self.article_urls.append(attrs["href"])
+                self.in_article = False
         if tag in ("img", "script") and attrs.get("src"):
             self.assets.append(attrs["src"])
         if tag == "link" and attrs.get("rel") == "stylesheet":
@@ -72,10 +79,11 @@ def verify(destination):
     source = Path(__file__).resolve().parents[1]
     articles = json.loads((source / "_data/articles.json").read_text())
     assert articles, "Article archive is empty"
-    article_links = pages["articles"].links
-    positions = [article_links.index(item["url"]) for item in sorted(articles, key=lambda item: item["date"], reverse=True)]
-    assert positions == sorted(positions), "Articles are not newest first"
-    assert not any(link.startswith("/articles/") and link != "/articles/" for link in article_links), "Articles should open Medium directly"
+    archive_files = [root / "articles/index.html"] + sorted(
+        (root / "articles/page").glob("*/index.html"), key=lambda file: int(file.parent.name))
+    article_links = [url for file in archive_files for url in Page(file).article_urls]
+    expected = [item["url"] for item in sorted(articles, key=lambda item: item["date"], reverse=True)]
+    assert article_links == expected, "Paginated archive must contain every article once, newest first, linking directly to Medium"
     products = json.loads((source / "_data/products.json").read_text())
     assert len(products) == 6, "Expected six retained products"
     for item in products:

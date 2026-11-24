@@ -13,6 +13,8 @@ markdown: kramdown
 permalink: /:year/:month/:day/:title/
 breadcrumbs: false
 search: false
+article_pagination:
+  per_page: 10
 atom_feed:
   hide: true
 footer:

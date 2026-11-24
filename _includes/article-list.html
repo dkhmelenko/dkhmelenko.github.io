@@ -1,4 +1,5 @@
-{% assign articles = site.data.articles | sort: 'date' | reverse %}
+{% assign articles = include.articles %}
+{% if articles == nil %}{% assign articles = site.data.articles_ordered | default: site.data.articles %}{% endif %}
 {% assign heading = include.heading | default: 'h2' %}
 <ol class="article-list">
   {% for article in articles limit: include.limit %}

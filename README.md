@@ -63,15 +63,37 @@ An invalid cache or a failed import with no cache exits unsuccessfully. Writes
 are atomic. The website renders previews into HTML; visitors' browsers never
 need to fetch Medium RSS. Article clicks go directly to Medium.
 
+## Article pagination and older stories
+
+The article archive displays ten previews per page. Page one is `/articles/`;
+subsequent pages use `/articles/page/2/`, `/articles/page/3/`, and so on. The
+Previous/Next navigation appears when there is more than one page. Change the
+positive integer `article_pagination.per_page` in `_config.yml` to adjust page size.
+The homepage continues to show the three newest articles.
+
+`_plugins/article_pagination.rb` generates the pages on every normal Jekyll build
+or local serve. It uses the existing Actions publisher; GitHub Pages' built-in
+safe-mode builder does not load custom plugin files. No preparation command,
+browser JavaScript, or additional gem is needed for pagination.
+
+Pagination includes every saved article, including historical records added
+later. A complete initial backfill still requires the owner's Medium export
+of published stories. The RSS snapshot is not a complete historical archive.
+Do not commit a full account export: keep private data/drafts out of the site
+and import only published story metadata and original public URLs.
+
 ## Checks
 
 ```sh
 python3 -m unittest discover -s tests -v
+python3 -m unittest discover -s tests/site -v
 JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
 python3 scripts/verify_site.py _site
 ```
 
-The importer suite checks synchronization and failure behavior. The artifact
+The importer suite checks synchronization and failure behavior. The pagination
+suite builds isolated Jekyll sites for page boundaries, empty archives, equal
+dates, base paths, metadata, and cleanup after the archive shrinks. The artifact
 check checks page/navigation coverage, chronological articles, six products,
 legacy product redirects, feed XML, domain, and local links/assets. Inspect the
 preview at desktop and phone widths when changing styles or layouts.

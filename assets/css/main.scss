@@ -65,6 +65,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid #2355ca; outline-offs
 .article-list, .talk-list { margin: 0; padding: 0; list-style: none; }
 .article-entry { padding: 1.7rem 0; border-bottom: 1px solid $border-color; }
 .article-entry:first-child { padding-top: .5rem; }
+.article-pagination { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .8rem; margin-top: 2rem; }
+.article-pagination > :first-child { justify-self: start; }
+.article-pagination > :last-child { justify-self: end; }
+.pagination-status, .pagination-unavailable { font-size: .85rem; color: $muted-text-color; }
+.pagination-unavailable { padding: .7rem 0; }
 .entry-meta { font-size: .8rem; color: $muted-text-color; margin: 0 0 .5rem; }
 .article-entry h2, .article-entry h3 { font-size: 1.3rem; margin: 0 0 .65rem; }
 .article-entry h2 a, .article-entry h3 a, .talk-entry h2 a, .talk-entry h3 a, .product-card h2 a { color: $text-color; text-decoration: none; }
