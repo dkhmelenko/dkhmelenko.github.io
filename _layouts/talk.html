@@ -1,7 +1,7 @@
 ---
 layout: profile
 ---
-<p class="entry-meta">{{ page.event | escape }} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>{% if page.location %} · {{ page.location | escape }}{% endif %}</p>
+<p class="entry-meta">{{ page.event | escape }} · {% include talk-date.html talk=page %}{% if page.location %} · {{ page.location | escape }}{% endif %}{% if page.language %} · {{ page.language | escape }}{% endif %}</p>
 <div class="reading-content">{{ content }}</div>
 <div class="action-links">
   {% if page.slides %}<a class="button button-primary" href="{{ page.slides | escape }}">View slides</a>{% endif %}

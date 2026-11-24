@@ -32,6 +32,12 @@ The pinned Jekyll 3.10 series matches GitHub Pages' supported Jekyll generation.
 
 Add a talk as a Markdown document with `title`, `event`, `date` (`YYYY-MM-DD`),
 `summary`, and optional `location`, `event_url`, `slides`, or `recording`.
+Optional `language` appears in both the archive and detail page. For a conference
+date range, use `date` for its first day and `end_date` for its last day. When
+only a video's publication date is known, add `date_label: Published` so the page
+does not imply that it is the recording date. Set `recording` to the YouTube watch
+URL to display the recording button.
+
 Talks appear newest first. Product records contain an ID, title, kind,
 description, local image path, external URL, and action label.
 

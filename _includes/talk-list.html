@@ -3,8 +3,8 @@
 <ol class="talk-list">
   {% for talk in talks limit: include.limit %}
   <li class="talk-entry">
-    <div class="talk-event"><span>{{ talk.event | escape }}</span><time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%B %-d, %Y' }}</time></div>
-    <div><{{ heading }}><a href="{{ talk.url | relative_url }}">{{ talk.title | escape }}</a></{{ heading }}><p>{{ talk.summary | escape }}</p><a class="text-link" href="{{ talk.url | relative_url }}">Talk details & slides</a></div>
+    <div class="talk-event"><span>{{ talk.event | escape }}</span><span class="entry-meta">{% include talk-date.html talk=talk %}</span>{% if talk.language %}<span class="entry-meta">{{ talk.language | escape }}</span>{% endif %}</div>
+    <div><{{ heading }}><a href="{{ talk.url | relative_url }}">{{ talk.title | escape }}</a></{{ heading }}><p>{{ talk.summary | escape }}</p><a class="text-link" href="{{ talk.url | relative_url }}">View details</a></div>
   </li>
   {% endfor %}
 </ol>

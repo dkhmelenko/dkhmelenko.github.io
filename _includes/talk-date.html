@@ -1,0 +1,3 @@
+{%- assign appearance = include.talk -%}
+{%- if appearance.date_label -%}{{ appearance.date_label | escape }} {% endif -%}
+<time datetime="{{ appearance.date | date: '%Y-%m-%d' }}">{{ appearance.date | date: '%B %-d, %Y' }}</time>{% if appearance.end_date %} – <time datetime="{{ appearance.end_date | date: '%Y-%m-%d' }}">{{ appearance.end_date | date: '%B %-d, %Y' }}</time>{% endif %}

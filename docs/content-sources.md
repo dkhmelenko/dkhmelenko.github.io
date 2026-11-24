@@ -25,3 +25,32 @@ Initial metadata includes ten recent articles returned by the public Medium RSS
 feed on November 18, 2026, with curated summaries. It is not a claim of a
 complete historical archive. Add older article records manually if desired;
 synchronization preserves them even when they leave the RSS window.
+
+## Added historical appearances
+
+- Mobiconf 2019, Kraków, October 3–4: official organizer recording
+  https://www.youtube.com/watch?v=JXJt1K-lh2E explicitly states the conference date
+  range. Slides: https://speakerdeck.com/dkhmelenko/best-of-login-experience .
+  The exact session day is unverified; the displayed dates are the event range.
+- 360|AnDev 2018, Denver, July 19–20: author's title slide in
+  https://speakerdeck.com/dkhmelenko/a-journey-to-smaller-apk-size-1 . Recording:
+  https://www.youtube.com/watch?v=OJDYfj-rdtw (John Wilker / 360Conferences).
+  Its description supports the approximate APK reduction from 70 MB to 20 MB.
+  The exact session day is unverified; the displayed dates are the event range.
+- droidcon Kraków 2017, December 1–2: author's title slide in
+  https://speakerdeck.com/dkhmelenko/how-git-helps-us-with-localization . No
+  recording was verified, so the page offers slides only. The exact session
+  day is unverified; the displayed dates are the event range.
+- AWS Notes. Chapter 2: Building Applications, online, April 16, 2024:
+  https://aws-user-group.com.ua/building-applications/ names the speaker, exact
+  Ukrainian title and language. Organizer event listing
+  https://dou.ua/calendar/50163/ provides the date. Recording:
+  https://www.youtube.com/watch?v=2uXjavuOf3A , published July 15, 2024. The
+  original-language title is retained alongside the English site description.
+- SoftPodcast engineering-journey conversation:
+  https://www.youtube.com/watch?v=tZ_pavoHbHU . YouTube's public metadata gives
+  April 9, 2024 as publication date. The recording date is unspecified and the
+  site labels the date as Published. The spoken-language field is omitted because
+  it was not independently verified from the audio. The description
+  and chapter list support the engineering journey, companies, teaching, and
+  knowledge-sharing summary.
