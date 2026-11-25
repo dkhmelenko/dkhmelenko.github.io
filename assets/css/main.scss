@@ -94,23 +94,23 @@ a:focus-visible, button:focus-visible { outline: 3px solid #2355ca; outline-offs
 .link-grid a { display: flex; flex-direction: column; padding: 1.3rem; border: 1px solid $border-color; border-radius: 7px; text-decoration: none; }
 .link-grid span { margin-top: .5rem; font-size: .85rem; color: $muted-text-color; }
 .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.8rem; }
-.product-card { --product-background: #f2f5fa; border: 1px solid $border-color; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 3px 12px rgba(23, 38, 59, .04); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-#unlock-the-code { --product-background: #fff5d9; }
-#practical-git { --product-background: #f9e9df; }
-#aws-essentials { --product-background: #eaf1ff; }
-#aws-starter-template { --product-background: #f8eded; }
-#public-speaking-guide { --product-background: #fffce2; }
-#interview-preparation { --product-background: #f0f2f5; }
+.product-card { --product-background: #f2f5fa; --product-accent: #445163; border: 1px solid $border-color; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 3px 12px rgba(23, 38, 59, .04); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+#unlock-the-code { --product-background: #fff5d9; --product-accent: #74500f; }
+#practical-git { --product-background: #f9e9df; --product-accent: #87451d; }
+#aws-essentials { --product-background: #eaf1ff; --product-accent: #2155a6; }
+#aws-starter-template { --product-background: #f8eded; --product-accent: #853e43; }
+#public-speaking-guide { --product-background: #fffce2; --product-accent: #68600c; }
+#interview-preparation { --product-background: #f0f2f5; --product-accent: #445163; }
 .product-card:focus-within { border-color: #a9bce3; box-shadow: 0 8px 24px rgba(23, 38, 59, .09); }
-.product-image { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--product-background); border-bottom: 1px solid rgba(23, 38, 59, .04); }
+.product-image { position: relative; display: block; aspect-ratio: 4 / 3; margin: .65rem .65rem 0; border-radius: 8px; background: radial-gradient(ellipse at 45% 35%, rgba(255, 255, 255, .75), rgba(255, 255, 255, 0) 75%), var(--product-background); box-shadow: inset 0 0 0 1px rgba(23, 38, 59, .035); }
 .product-image:focus-visible { outline-offset: -5px; }
-.product-image img { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: block; width: 82%; height: auto; max-height: 82%; object-fit: contain; border-radius: 4px; box-shadow: 0 5px 14px rgba(23, 38, 59, .1); }
-.product-card--book .product-image img { width: auto; max-width: 66%; height: 88%; max-height: 88%; border-radius: 2px; box-shadow: 3px 7px 14px rgba(23, 38, 59, .18); }
+.product-image img { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: block; width: 82%; height: auto; max-height: 82%; object-fit: contain; border-radius: 4px; box-shadow: 0 2px 5px rgba(23, 38, 59, .09), 0 1px 2px rgba(23, 38, 59, .04); }
+.product-card--book .product-image img { width: auto; max-width: 66%; height: 88%; max-height: 88%; border-radius: 2px; box-shadow: 4px 10px 18px rgba(23, 38, 59, .16), 1px 2px 4px rgba(23, 38, 59, .1); }
 @media (hover: hover) and (pointer: fine) {
   .product-card:hover { transform: translateY(-3px); border-color: #c5d1e3; box-shadow: 0 10px 26px rgba(23, 38, 59, .09); }
 }
 .product-content { padding: 1.4rem; display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
-.product-kind { display: inline-block; margin-bottom: .9rem; padding: .2rem .65rem; border: 1px solid #d5e0f4; border-radius: 999px; background: #edf2fd; color: $primary-color; font-size: .72rem; font-weight: 650; line-height: 1.5; }
+.product-kind { display: inline-block; margin-bottom: .9rem; padding: .2rem .65rem; border: 1px solid rgba(23, 38, 59, .08); border-radius: 999px; background: var(--product-background); color: var(--product-accent); font-size: .72rem; font-weight: 650; line-height: 1.5; }
 .product-content h2 { font-size: 1.2rem; margin: 0 0 .8rem; }
 .product-content p:not(.entry-meta) { font-size: .9rem; color: $muted-text-color; margin: 0 0 1.2rem; }
 .product-content .text-link { margin-top: auto; }
