@@ -93,6 +93,12 @@ a:focus-visible, button:focus-visible { outline: 3px solid #2355ca; outline-offs
 .link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 2rem 0; }
 .link-grid a { display: flex; flex-direction: column; padding: 1.3rem; border: 1px solid $border-color; border-radius: 7px; text-decoration: none; }
 .link-grid span { margin-top: .5rem; font-size: .85rem; color: $muted-text-color; }
+.about-links a { border-radius: 12px; color: $text-color; background: #f2f5fa; transition: border-color .2s ease, box-shadow .2s ease; }
+.about-links a:nth-child(1) { background: #eaf1ff; }
+.about-links a:nth-child(2) { background: #f0f2f5; }
+.about-links a:nth-child(3) { background: #fff5d9; }
+.about-links a:hover { border-color: #c5d1e3; box-shadow: 0 5px 16px rgba(23, 38, 59, .06); }
+.about-links a:hover strong { color: $primary-color; }
 .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.8rem; }
 .product-card { --product-background: #f2f5fa; --product-accent: #445163; border: 1px solid $border-color; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 3px 12px rgba(23, 38, 59, .04); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
 #unlock-the-code { --product-background: #fff5d9; --product-accent: #74500f; }

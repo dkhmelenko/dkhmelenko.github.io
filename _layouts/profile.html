@@ -7,7 +7,8 @@ layout: default
     <header class="page-intro">
       {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow | escape }}</p>{% endif %}
       <h1>{{ page.heading | default: page.title | escape }}</h1>
-      {% if page.description %}<p class="page-deck">{{ page.description | escape }}</p>{% endif %}
+      {% assign page_intro = page.intro | default: page.description %}
+      {% if page_intro %}<p class="page-deck">{{ page_intro | escape }}</p>{% endif %}
     </header>
     {% endunless %}
     <div class="professional-content">{{ content }}</div>

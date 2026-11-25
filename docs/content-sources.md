@@ -13,6 +13,13 @@ or client claims have been invented.
 - Products: existing repository `_posts` metadata, migrated without changing destinations.
 - Existing engineering, consulting, and guidance services: previous `_includes/services.html`.
 
+The About page's concrete examples use the Android app-size case study already
+documented below and the PyConES payment-security session and slides above.
+The PyConES speaker bio also confirms the Preply tech lead role, mentoring,
+and ongoing code improvements. The page does not attribute unverified team,
+business, or reliability metrics to that work. Its visible introduction is
+separate from its page-specific search description.
+
 ## Talk dates
 
 - PyConES, November 8, 2026: official session URL above and own slides.
