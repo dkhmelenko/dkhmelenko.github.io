@@ -9,6 +9,3 @@ summary: "A conversation about my engineering journey, lessons from Freeletics, 
 A conversation about my path from mobile development to backend and cloud engineering, my experience at Freeletics, Shopify, and Preply, and the role of discipline and perseverance in an engineering career.
 
 The discussion also touches on teaching and sharing knowledge with other engineers.
-
-Published by SoftPodcast on April 9, 2024. This is the video's publication date; the recording date is not specified.
-{: .talk-context}

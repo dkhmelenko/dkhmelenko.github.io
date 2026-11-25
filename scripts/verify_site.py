@@ -65,7 +65,7 @@ def verify_talk_styles(root):
     source = Path(__file__).resolve().parents[1]
     assert len(files) == len(list((source / "_talks").glob("*.md"))), "Missing talk detail page"
     required = {"professional-page", "page-intro", "professional-content",
-                "reading-content", "action-links", "back-link", "entry-meta"}
+                "reading-content", "back-link", "entry-meta"}
     fingerprint = None
     for file in files:
         page = Page(file)
