@@ -98,6 +98,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #2355ca; outline-offs
 .product-image { display: block; background: #f6f8fb; }
 .product-image img { display: block; width: 100%; height: 200px; object-fit: contain; }
 .product-content { padding: 1.4rem; display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
+.product-kind { display: inline-block; margin-bottom: .9rem; padding: .2rem .65rem; border: 1px solid #d5e0f4; border-radius: 999px; background: #edf2fd; color: $primary-color; font-size: .72rem; font-weight: 650; line-height: 1.5; }
 .product-content h2 { font-size: 1.2rem; margin: 0 0 .8rem; }
 .product-content p:not(.entry-meta) { font-size: .9rem; color: $muted-text-color; margin: 0 0 1.2rem; }
 .product-content .text-link { margin-top: auto; }

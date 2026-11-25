@@ -6,7 +6,7 @@ layout: default
     {% unless page.home %}
     <header class="page-intro">
       {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow | escape }}</p>{% endif %}
-      <h1>{{ page.title | escape }}</h1>
+      <h1>{{ page.heading | default: page.title | escape }}</h1>
       {% if page.description %}<p class="page-deck">{{ page.description | escape }}</p>{% endif %}
     </header>
     {% endunless %}
