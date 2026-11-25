@@ -14,8 +14,8 @@ redirect_from:
 ---
 <div class="product-grid">
   {% for product in site.data.products %}
-  <article class="product-card" id="{{ product.id | escape }}">
-    <a class="product-image" href="{{ product.url | escape }}" aria-label="View {{ product.title | escape }}"><img src="{{ product.image | relative_url }}" alt="{{ product.title | escape }} cover" loading="lazy" width="600" height="400"></a>
+  <article class="product-card product-card--{{ product.kind | slugify }}" id="{{ product.id | escape }}">
+    <a class="product-image" href="{{ product.url | escape }}" aria-label="View {{ product.title | escape }}"><img src="{{ product.image | relative_url }}" alt="{{ product.title | escape }} cover" loading="lazy" {% if product.kind == 'Book' %}width="768" height="1232"{% else %}width="400" height="300"{% endif %}></a>
     <div class="product-content"><span class="product-kind">{{ product.kind | escape }}</span><h2><a href="{{ product.url | escape }}">{{ product.title | escape }}</a></h2><p>{{ product.description | escape }}</p><a class="text-link" href="{{ product.url | escape }}">{{ product.action | escape }}</a></div>
   </article>
   {% endfor %}
