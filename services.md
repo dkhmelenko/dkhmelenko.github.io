@@ -2,33 +2,30 @@
 title: Services
 permalink: /services/
 eyebrow: Work with me
-description: "Engineering, consulting, and practical guidance for teams and individuals."
+description: "Software engineering, consulting, collaboration, mentoring, and workshops on cloud security, AI adoption, and engineering best practices."
 ---
 <div class="service-list">
 <section markdown="1">
 ## Software engineering
 
-Building scalable, resilient backend applications and working through the architectural decisions behind them. My experience covers backend development, cloud technologies, and application security.
+Building scalable, resilient backend applications and working through the architectural decisions behind them. My experience covers backend development, cloud technologies, and application and cloud security.
 </section>
 <section markdown="1">
 ## Technical consulting
 
-Research and analysis for web and cloud applications. An opportunity to work through an engineering challenge, examine the tradeoffs, and identify practical next steps.
+Practical guidance on software architecture, cloud security, and AI adoption. Together, we can examine tradeoffs, evaluate tools and approaches, and establish best practices that fit your team's needs.
 </section>
 <section markdown="1">
-## Mentoring & knowledge sharing
+## Mentoring & workshops
 
-Guidance for engineers and teams on programming, cloud systems, engineering practices, and career development. I also share these topics through talks, writing, books, and courses.
+Guidance for engineers and hands-on workshops for teams on cloud systems, cloud security, AI adoption, and engineering best practices. Sessions can be tailored to your team's challenges, with practical lessons to apply in day-to-day work.
+</section>
+<section markdown="1">
+## Collaboration
+
+Working together on engineering projects, technical content, and community initiatives. I welcome opportunities to exchange ideas, share knowledge, and build useful things with fellow engineers and teams.
 </section>
 </div>
-<div id="contact" class="contact-panel" markdown="1">
-## Start a conversation
-
-Tell me about your challenge, the context, and what you would like to achieve.
-
-[Get in touch](mailto:d.khmelenko@gmail.com){: .button .button-primary}
-
-Or send a message here:
-
-{% include contact-form.html %}
+<div id="contact" class="action-links">
+  <a class="button button-primary" href="{{ '/contact/' | relative_url }}">Get in touch</a>
 </div>
