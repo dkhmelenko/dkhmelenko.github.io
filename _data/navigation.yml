@@ -1,7 +1,7 @@
 main:
   - title: About
     url: /about/
-  - title: Talks & conferences
+  - title: Talks
     url: /talks/
   - title: Articles
     url: /articles/
