@@ -6,9 +6,6 @@ description: "Dmytro Khmelenko, software engineer and tech lead working on payme
 header:
   og_image: /img/social-preview.png
   og_image_alt: "Dmytro Khmelenko — Building reliable software. Helping engineers grow."
-featured_talks:
-  - /talks/pycon-italia-2026/
-  - /talks/360andev-2018/
 ---
 <span id="page-top"></span>
 <section class="intro-hero" aria-labelledby="intro-title">
@@ -29,8 +26,8 @@ featured_talks:
   </div>
 </section>
 <section class="home-section" aria-labelledby="talks-title">
-  <div class="section-heading section-heading-inline"><div><p class="eyebrow">On stage</p><h2 id="talks-title">Selected talks</h2></div><a href="{{ '/talks/' | relative_url }}">All talks</a></div>
-  {% include talk-list.html selected=page.featured_talks heading='h3' %}
+  <div class="section-heading section-heading-inline"><div><p class="eyebrow">On stage</p><h2 id="talks-title">Recent talks</h2></div><a href="{{ '/talks/' | relative_url }}">All talks</a></div>
+  {% include talk-list.html limit=2 heading='h3' %}
 </section>
 <section class="home-section" aria-labelledby="articles-title">
   <div class="section-heading section-heading-inline"><div><p class="eyebrow">From the notebook</p><h2 id="articles-title">Recent articles</h2></div><a href="{{ '/articles/' | relative_url }}">All articles</a></div>

@@ -45,8 +45,8 @@ recording button.
 Talks appear newest first. Product records contain an ID, title, kind,
 description, local image path, external URL, and action label.
 
-The homepage's `featured_talks` list in `index.html` selects two distinct talks
-by their local URLs; it does not change the chronological Talks archive.
+The homepage automatically shows the two most recent talks, newest first,
+from the same chronological collection as the full Talks archive.
 Recent article cards still show the three newest saved articles automatically.
 The featured book reuses the `unlock-the-code` product record.
 
