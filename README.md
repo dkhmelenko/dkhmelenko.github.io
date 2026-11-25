@@ -45,6 +45,16 @@ recording button.
 Talks appear newest first. Product records contain an ID, title, kind,
 description, local image path, external URL, and action label.
 
+The homepage's `featured_talks` list in `index.html` selects two distinct talks
+by their local URLs; it does not change the chronological Talks archive.
+Recent article cards still show the three newest saved articles automatically.
+The featured book reuses the `unlock-the-code` product record.
+
+Homepage search and share metadata live in `index.html`; verified profile links
+are under `social.links` in `_config.yml`. To regenerate the checked-in share
+image on macOS, run `swift scripts/render_social_preview.swift`. Normal Jekyll
+builds use `img/social-preview.png` directly and do not require Swift.
+
 Public facts and talk dates are recorded in [content sources](docs/content-sources.md).
 The biography is intentionally concise; expand it with verified career details.
 Contact uses the existing Formspree endpoint through a labeled native form, with

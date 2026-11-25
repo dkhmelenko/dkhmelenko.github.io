@@ -1,0 +1,12 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ '/#person' | absolute_url | jsonify }},
+  "name": {{ site.name | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "jobTitle": "Tech Lead & Software Engineer",
+  "image": {{ '/img/profile_sq.jpg' | absolute_url | jsonify }},
+  "sameAs": {{ site.social.links | jsonify }}
+}
+</script>

@@ -40,12 +40,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid #2355ca; outline-offs
 .page-intro h1 { margin: 0 0 1.15rem; font-size: clamp(2.3rem, 5vw, 3.4rem); line-height: 1.12; letter-spacing: -.045em; }
 .page-deck { color: $muted-text-color; font-size: 1.15rem; line-height: 1.65; }
 .intro-hero { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 4rem; align-items: center; padding-bottom: 4.4rem; }
-.intro-hero h1 { font-size: clamp(2.6rem, 5vw, 3.65rem); line-height: 1.1; margin: 0 0 1.5rem; letter-spacing: -.05em; }
+.intro-hero h1 { font-size: clamp(2.4rem, 4.3vw, 3.2rem); line-height: 1.1; margin: 0 0 1.5rem; letter-spacing: -.05em; }
 .intro-hero h1 span { color: $primary-color; }
 .hero-description { color: $muted-text-color; margin: 0; font-size: 1.05rem; }
 .hero-portrait { margin: 0; display: block; width: 100%; }
 .hero-portrait img { display: block; width: 100%; height: auto; border-radius: 18px; }
-.hero-portrait figcaption { text-align: center; font-size: .8rem; color: $muted-text-color; margin-top: .8rem; }
 .action-links { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.8rem 0 0; align-items: center; }
 .button { display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1.15rem; border: 1px solid transparent; border-radius: 6px; font-size: .85rem; font-weight: 650; text-decoration: none; min-height: 44px; transition: background-color .15s; }
 .button-primary, .button-primary:visited { color: #fff; background: $primary-color; }
@@ -61,6 +60,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid #2355ca; outline-offs
 .focus-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
 .focus-grid h3 { margin: 0 0 .7rem; }
 .focus-grid p { font-size: .92rem; color: $muted-text-color; margin: 0; }
+.professional-home .focus-grid { gap: 1.2rem; }
+.professional-home .focus-grid > div { padding: 1.5rem; border-radius: 12px; background: #eaf1ff; }
+.professional-home .focus-grid > div:nth-child(2) { background: #f0f2f5; }
+.professional-home .focus-grid > div:nth-child(3) { background: #fff5d9; }
 .home-section { margin-top: 3.8rem; }
 .article-list, .talk-list { margin: 0; padding: 0; list-style: none; }
 .article-entry { padding: 1.7rem 0; border-bottom: 1px solid $border-color; }
@@ -81,9 +84,22 @@ a:focus-visible, button:focus-visible { outline: 3px solid #2355ca; outline-offs
 .talk-event { display: flex; flex-direction: column; gap: .25rem; font-size: .9rem; font-weight: 650; }
 .talk-event time { color: $muted-text-color; font-size: .8rem; font-weight: 400; }
 .talk-entry h2, .talk-entry h3 { margin: 0 0 .65rem; font-size: 1.2rem; }
+.professional-home .talk-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; }
+.professional-home .talk-entry { display: flex; flex-direction: column; gap: 1rem; padding: 1.5rem; border: 1px solid $border-color; border-radius: 12px; }
+.professional-home .talk-event { flex-direction: row; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.professional-home .talk-event > span:first-child { padding: .2rem .6rem; border-radius: 6px; background: #edf2fd; color: $primary-color; font-size: .8rem; }
+.professional-home .talk-entry > div:last-child { display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
+.professional-home .talk-entry .text-link { margin-top: auto; padding-top: .6rem; }
+.article-list--cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+.article-list--cards .article-entry { display: flex; flex-direction: column; align-items: flex-start; padding: 1.4rem; border: 1px solid $border-color; border-radius: 12px; background: #f8faff; }
+.article-list--cards .article-entry h3 { font-size: 1.1rem; line-height: 1.35; }
+.article-list--cards .article-entry .entry-meta { font-size: .78rem; }
+.article-list--cards .article-entry .text-link { margin-top: auto; padding-top: .7rem; }
 .resource-band { margin-top: 3.8rem; padding: 2.5rem; border-radius: 10px; background: #f2f5fa; }
 .resource-band h2 { margin: 0 0 1rem; }
 .resource-band p:not(.eyebrow) { color: $muted-text-color; }
+.featured-resource { --product-background: #fff5d9; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 2.4rem; align-items: center; padding: 2rem; border: 1px solid $border-color; border-radius: 12px; background: #fff; }
+.featured-resource .product-image { margin: 0; aspect-ratio: 1; }
 .contact-section { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .contact-section p:not(.eyebrow) { color: $muted-text-color; margin: 1rem 0 .5rem; }
 .contact-section .button { white-space: nowrap; }
@@ -151,8 +167,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid #2355ca; outline-offs
   .intro-hero { grid-template-columns: 1fr; gap: 1.8rem; padding-bottom: 2.5rem; }
   .intro-hero h1 { font-size: clamp(2.25rem, 8vw, 3.2rem); }
   .hero-portrait { width: 130px; grid-row: 1; }
-  .hero-portrait figcaption { display: none; }
   .focus-grid, .link-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .professional-home .talk-list, .article-list--cards { grid-template-columns: 1fr; }
+  .featured-resource { grid-template-columns: 1fr; gap: 1.6rem; }
+  .featured-resource > .product-card--book { width: 100%; max-width: 240px; justify-self: center; }
   .section-heading-inline { align-items: flex-start; flex-direction: column; }
   .talk-entry { grid-template-columns: 1fr; gap: .7rem; }
   .talk-event { flex-direction: row; flex-wrap: wrap; gap: .7rem; align-items: baseline; }

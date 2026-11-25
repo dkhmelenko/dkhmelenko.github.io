@@ -1,5 +1,12 @@
 title: Dmytro Khmelenko
 name: Dmytro Khmelenko
+social:
+  type: Person
+  name: Dmytro Khmelenko
+  links:
+    - https://www.linkedin.com/in/dmytro-khmelenko/
+    - https://github.com/dkhmelenko
+    - https://medium.com/@dkhmelenko
 description: "Tech lead, software engineer, author, and speaker. Reliable systems, technical leadership, and shared knowledge."
 url: https://dkhmelenko.com
 baseurl: ""

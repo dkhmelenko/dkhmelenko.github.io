@@ -1,12 +1,12 @@
 {% assign articles = include.articles %}
 {% if articles == nil %}{% assign articles = site.data.articles_ordered | default: site.data.articles %}{% endif %}
 {% assign heading = include.heading | default: 'h2' %}
-<ol class="article-list">
+<ol class="article-list{% if include.compact %} article-list--cards{% endif %}">
   {% for article in articles limit: include.limit %}
   <li class="article-entry">
     <p class="entry-meta"><time datetime="{{ article.date | escape }}">{{ article.date | date: '%B %-d, %Y' }}</time> · {{ article.publication | default: 'Medium' | escape }}</p>
     <{{ heading }}><a href="{{ article.url | escape }}">{{ article.title | escape }}</a></{{ heading }}>
-    <p>{{ article.excerpt | escape }}</p>
+    <p>{% if include.compact %}{{ article.excerpt | truncatewords: 20 | escape }}{% else %}{{ article.excerpt | escape }}{% endif %}</p>
     <a class="text-link" href="{{ article.url | escape }}" aria-label="Read {{ article.title | escape }} on Medium">Read on Medium</a>
   </li>
   {% endfor %}
