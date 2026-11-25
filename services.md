@@ -30,11 +30,5 @@ Tell me about your challenge, the context, and what you would like to achieve.
 
 Or send a message here:
 
-<form class="contact-form" action="https://formspree.io/f/xzblzggy" method="post">
-  <div><label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" autocomplete="name" required></div>
-  <div><label for="contact-email">Your email</label><input id="contact-email" name="email" type="email" autocomplete="email" required></div>
-  <div class="contact-message"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" required></textarea></div>
-  <p class="contact-privacy">Your message and contact details are sent through Formspree so I can reply.</p>
-  <button class="button button-primary" type="submit">Send message</button>
-</form>
+{% include contact-form.html %}
 </div>

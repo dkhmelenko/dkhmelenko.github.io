@@ -24,6 +24,7 @@ The pinned Jekyll 3.10 series matches GitHub Pages' supported Jekyll generation.
 | Content | Location |
 | --- | --- |
 | Home, About, Services | `index.html`, `about.md`, `services.md` |
+| Contact page and shared form | `contact.html`, `_includes/contact-form.html` |
 | Top navigation | `_data/navigation.yml` |
 | Talks and appearances | `_talks/*.md` |
 | Products and external destinations | `_data/products.json` |
