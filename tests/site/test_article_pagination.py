@@ -45,6 +45,7 @@ class PaginationTests(unittest.TestCase):
         (self.source / '_layouts').mkdir()
         shutil.copytree(ROOT / '_includes', self.source / '_includes')
         shutil.copyfile(ROOT / 'articles.html', self.source / 'articles.html')
+        shutil.copyfile(ROOT / 'articles-page-one.html', self.source / 'articles-page-one.html')
         shutil.copyfile(ROOT / 'index.html', self.source / 'index.html')
         shutil.copyfile(ROOT / '_layouts/profile.html', self.source / '_layouts/profile.html')
         # A minimal layout exercises the real page metadata without theme assets.
@@ -95,7 +96,10 @@ class PaginationTests(unittest.TestCase):
         self.assertIn('/articles/page/3/', pages[1].links)
         self.assertNotIn('/articles/page/4/', pages[2].links)
         self.assertTrue(all(page.current_pages == 1 for page in pages))
-        self.assertFalse((root / 'articles/page/1').exists())
+        first_page_alias = root / 'articles/page/1/index.html'
+        self.assertTrue(first_page_alias.exists(), 'Page one alias must resolve')
+        self.assertEqual(Archive(first_page_alias).canonicals, ['https://example.org/articles/'])
+        self.assertIn('url=/articles/', first_page_alias.read_text())
         for path in paths:
             self.assertIn('<title>Articles</title>', path.read_text())
         self.assertEqual(pages[1].canonicals, ['https://example.org/articles/page/2/'])
@@ -128,6 +132,10 @@ class PaginationTests(unittest.TestCase):
         self.assertIn('/preview/articles/page/2/', Archive(root / 'articles/index.html').links)
         self.assertIn('/preview/articles/', Archive(second).links)
         self.assertEqual(Archive(second).canonicals, ['https://example.org/preview/articles/page/2/'])
+        first_page_alias = root / 'articles/page/1/index.html'
+        self.assertTrue(first_page_alias.exists(), 'Page one alias must respect baseurl')
+        self.assertEqual(Archive(first_page_alias).canonicals, ['https://example.org/preview/articles/'])
+        self.assertIn('url=/preview/articles/', first_page_alias.read_text())
 
     def test_equal_dates_keep_a_stable_order(self):
         root, records = self.build(11, same_date=True)

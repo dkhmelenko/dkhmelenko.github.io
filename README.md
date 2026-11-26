@@ -90,6 +90,7 @@ need to fetch Medium RSS. Article clicks go directly to Medium.
 
 The article archive displays ten previews per page. Page one is `/articles/`;
 subsequent pages use `/articles/page/2/`, `/articles/page/3/`, and so on. The
+`/articles/page/1/` alias redirects to `/articles/`.
 Previous/Next navigation appears when there is more than one page. Change the
 positive integer `article_pagination.per_page` in `_config.yml` to adjust page size.
 The homepage continues to show the three newest articles.
