@@ -4,7 +4,7 @@
 <ol class="article-list{% if include.compact %} article-list--cards{% endif %}">
   {% for article in articles limit: include.limit %}
   <li class="article-entry">
-    <p class="entry-meta"><time datetime="{{ article.date | escape }}">{{ article.date | date: '%B %-d, %Y' }}</time> · {{ article.publication | default: 'Medium' | escape }}</p>
+    <p class="entry-meta"><time datetime="{{ article.date | escape }}">{{ article.date | date: '%B %-d, %Y' }}</time></p>
     <{{ heading }}><a href="{{ article.url | escape }}">{{ article.title | escape }}</a></{{ heading }}>
     <p>{% if include.compact %}{{ article.excerpt | truncatewords: 20 | escape }}{% else %}{{ article.excerpt | escape }}{% endif %}</p>
     <a class="text-link" href="{{ article.url | escape }}" aria-label="Read {{ article.title | escape }} on Medium">Read on Medium</a>
