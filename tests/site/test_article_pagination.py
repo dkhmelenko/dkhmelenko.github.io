@@ -96,7 +96,8 @@ class PaginationTests(unittest.TestCase):
         self.assertNotIn('/articles/page/4/', pages[2].links)
         self.assertTrue(all(page.current_pages == 1 for page in pages))
         self.assertFalse((root / 'articles/page/1').exists())
-        self.assertIn('Articles — Page 2', paths[1].read_text())
+        for path in paths:
+            self.assertIn('<title>Articles</title>', path.read_text())
         self.assertEqual(pages[1].canonicals, ['https://example.org/articles/page/2/'])
 
     def test_exact_full_page_does_not_create_empty_next_page(self):

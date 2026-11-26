@@ -32,7 +32,6 @@ module ProfessionalSite
         if number > 1
           page.data = original_data.dup
           page.data["article_archive"] = false
-          page.data["title"] = "#{original_data['title']} — Page #{number}"
           page.data["permalink"] = page_url(number)
           page.content = archive.content
           site.pages << page
