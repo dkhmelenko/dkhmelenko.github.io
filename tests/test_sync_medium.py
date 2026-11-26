@@ -107,6 +107,16 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(self.read()[0]['url'],
                          'https://levelup.gitconnected.com/different-story-123456abcdef')
 
+    def test_older_eleven_character_story_ids_preserve_saved_subtitles(self):
+        old = self.cache(url='https://medium.com/@author/original-title-c1569fbd7e6',
+                         subtitle='The original Medium subtitle')
+        with server(feed(item(url='https://levelup.gitconnected.com/new-title-c1569fbd7e6'),
+                         item(url='https://medium.com/@author/new-story-123456abcdef'))) as url:
+            self.assertTrue(medium.sync(url, self.data))
+        self.assertEqual(len(self.read()), 2)
+        self.assertEqual(self.read()[1], old)
+        self.assertEqual(medium._identity(old['url']), 'c1569fbd7e6')
+
     def test_failed_atomic_replace_preserves_existing_file_and_cleans_temporary(self):
         self.cache()
         original = self.data.read_bytes()

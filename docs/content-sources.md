@@ -30,10 +30,30 @@ separate from its page-specific search description.
 
 ## Article inventory
 
-Initial metadata includes ten recent articles returned by the public Medium RSS
-feed on November 18, 2026, with curated summaries. It is not a claim of a
-complete historical archive. Add older article records manually if desired;
-synchronization preserves them even when they leave the RSS window.
+The archive combines the initial ten recent RSS entries saved on November 18,
+2026 with published article metadata from the owner's September 26, 2025 Medium
+export, imported on November 26, 2026. The backup contains 139 standalone
+articles, 119 published responses/comments, and 27 drafts. Only standalone
+articles were imported, identified by their article-title markup and published
+metadata; responses, drafts, and other account data were excluded.
+
+The merge added 131 articles, updated eight existing entries with their exported
+titles and subtitles, and retained two newer RSS-only entries: 141 articles in
+total. Existing publication URLs, dates, images, and publication names were
+preserved on matches, deduplicated by Medium story ID. Of the 139 exported
+articles, 130 have explicit subtitles. The other nine retain an empty subtitle
+and use their exported summary as the preview. The two newer RSS-only records
+keep their existing previews. No full article bodies or account export files
+are included in the repository.
+
+The importer also recognizes the 11-character story IDs present in ten older
+articles, in addition to 12-character IDs, so publication or URL changes do not
+create duplicates. A newer saved RSS article that was still a draft in the
+2025 backup keeps its published record; no draft metadata was imported for it.
+
+This is not a claim of a complete current archive: the export ends in 2025, and
+RSS only supplies recent entries. Synchronization preserves saved historical
+records even when they leave the RSS window.
 
 ## Added historical appearances
 

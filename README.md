@@ -72,9 +72,12 @@ To refresh an existing record's metadata from RSS, remove that record and rerun
 the importer while the article is still present in the feed.
 
 Medium supplies a limited recent feed, not a guaranteed complete history. The
-initial archive contains ten recent articles. Older articles can be added with
-`id`, `title`, `date`, `url`, and `excerpt`; optional fields are `publication` and
-`image`. Use plain text and ISO dates. Links allow Medium domains and the known
+archive now includes published articles from the owner's September 26, 2025
+export, merged with the later saved RSS entries. Older articles can be added with
+`id`, `title`, `date`, `url`, and `excerpt`; optional fields are `subtitle`,
+`publication`, and `image`. Imported previews use the actual subtitle when one
+exists, with the exported summary as a fallback. Use plain text and ISO dates.
+Links allow Medium domains and the known
 publication `levelup.gitconnected.com`; add other trusted publication domains to
 `PUBLICATION_HOSTS` in the importer when needed.
 
@@ -97,8 +100,9 @@ safe-mode builder does not load custom plugin files. No preparation command,
 browser JavaScript, or additional gem is needed for pagination.
 
 Pagination includes every saved article, including historical records added
-later. A complete initial backfill still requires the owner's Medium export
-of published stories. The RSS snapshot is not a complete historical archive.
+later. The 2025 export supplied the historical backfill; it does not cover
+articles published after that backup. Later RSS snapshots contribute newer
+entries, but neither source guarantees a complete current account history.
 Do not commit a full account export: keep private data/drafts out of the site
 and import only published story metadata and original public URLs.
 

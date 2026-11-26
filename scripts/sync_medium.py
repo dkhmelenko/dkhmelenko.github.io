@@ -71,9 +71,9 @@ def _canonical_url(value):
 
 def _identity(url):
     canonical = _canonical_url(url)
-    # Medium preserves a 12-hex story ID when a title or publication changes.
+    # Exported stories use 11- or 12-hex IDs, preserved across title/publication changes.
     # Keep the entire destination URL, including meaningful query parameters.
-    match = re.search(r'(?:/|-)([0-9a-f]{12})$', urlsplit(canonical).path, re.IGNORECASE)
+    match = re.search(r'(?:/|-)([0-9a-f]{11,12})$', urlsplit(canonical).path, re.IGNORECASE)
     return match.group(1).lower() if match else canonical
 
 
