@@ -27,10 +27,10 @@ func text(_ value: String, x: CGFloat, y: CGFloat, size: CGFloat, weight: NSFont
         .foregroundColor: colour
     ])
 }
-text("SOFTWARE ENGINEER · TECH LEAD · AUTHOR", x: 88, y: 489, size: 20, weight: .semibold, colour: blue)
+text("HANDS-ON TECH LEAD · SOFTWARE ENGINEER", x: 88, y: 489, size: 20, weight: .semibold, colour: blue)
 text("Dmytro Khmelenko", x: 84, y: 379, size: 68, weight: .bold, colour: ink)
-text("Building reliable software.", x: 88, y: 267, size: 46, weight: .semibold, colour: ink)
-text("Helping engineers grow.", x: 88, y: 207, size: 46, weight: .semibold, colour: blue)
+text("Reliable systems.", x: 88, y: 267, size: 46, weight: .semibold, colour: ink)
+text("Clear technical direction.", x: 88, y: 207, size: 46, weight: .semibold, colour: blue)
 text("dkhmelenko.com", x: 88, y: 102, size: 25, weight: .medium, colour: colour(83, 98, 119))
 
 NSGraphicsContext.restoreGraphicsState()

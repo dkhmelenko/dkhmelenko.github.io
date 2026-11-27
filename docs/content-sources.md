@@ -5,6 +5,13 @@ and the author's own recent speaking materials. The full LinkedIn employment
 history was not available to the research tools; no role chronology, metrics,
 or client claims have been invented.
 
+The homepage revision on November 27, 2026 uses the LinkedIn About text supplied
+directly by the owner in this conversation. It confirms responsibility for
+payments systems and the backend platform at Preply, architecture and technical
+risk assessment, reliability and security, design reviews, mentoring, and
+open-source contributions. The homepage condenses these responsibilities without
+adding business metrics or claiming staff/principal/director titles.
+
 - LinkedIn: https://www.linkedin.com/in/dmytro-khmelenko/
 - Current payments/platform description and 15+ years: https://speakerdeck.com/dkhmelenko/securing-django-payments-pycon-spain-2026
 - Current tech lead role and mentoring: https://pretalx.com/pycones-2026/talk/YMQXEH/
