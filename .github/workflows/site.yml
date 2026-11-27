@@ -5,8 +5,6 @@ on:
     branches: [master]
   pull_request:
   workflow_dispatch:
-  schedule:
-    - cron: '23 6 * * *'
 
 permissions:
   contents: read
@@ -16,45 +14,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  sync:
-    name: Refresh Medium archive
-    if: >-
-      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') &&
-      github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          ref: ${{ github.event.repository.default_branch }}
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-      - name: Test importer
-        run: python3 -m unittest discover -s tests -v
-      - name: Import recent articles
-        run: python3 scripts/sync_medium.py
-      - name: Persist article metadata
-        run: |
-          if ! git diff --quiet -- _data/articles.json; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add _data/articles.json
-            git commit -m 'content: refresh Medium article previews'
-            git push
-          fi
-
   build:
     name: Test and build Jekyll
-    needs: sync
-    if: ${{ always() && !cancelled() && (needs.sync.result == 'success' || needs.sync.result == 'skipped') }}
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6
         with:
-          # Scheduled imports may have committed newer data after the event SHA.
-          ref: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref_name || github.sha }}
           persist-credentials: false
       - uses: actions/setup-python@v6
         with:
@@ -73,6 +39,27 @@ jobs:
         run: bundle exec jekyll build --strict_front_matter
       - name: Verify public pages and migration
         run: python3 scripts/verify_site.py _site
+      - name: Install browser test dependencies
+        run: python3 -m pip install -r tests/browser/requirements.txt
+      - name: Install Chromium
+        run: python3 -m playwright install --with-deps chromium
+      - name: Check desktop/mobile rendering and pagination
+        run: python3 -m unittest discover -s tests/browser -v
+      - name: Upload browser screenshots
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: browser-screenshots-${{ github.event.pull_request.number || github.run_id }}
+          path: test-results/browser/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Upload PR preview
+        if: ${{ github.event_name == 'pull_request' }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: site-preview-${{ github.event.pull_request.number }}
+          path: _site/
+          retention-days: 14
       - name: Upload Pages artifact
         if: ${{ github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
         uses: actions/upload-pages-artifact@v4

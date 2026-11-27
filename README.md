@@ -68,6 +68,11 @@ python3 scripts/sync_medium.py
 
 The importer merges the profile RSS feed into the durable JSON archive. Existing
 records win, so curated titles, summaries and older articles remain intact.
+The daily workflow also supplies `--pending-data` with the open update PR's
+archive, so unmerged additions remain available after they leave the RSS feed.
+Default-branch values take precedence over pending metadata for matching stories.
+The PR's merge-base archive distinguishes new additions from existing entries,
+so articles deliberately removed on the default branch are not resurrected.
 To refresh an existing record's metadata from RSS, remove that record and rerun
 the importer while the article is still present in the feed.
 
@@ -125,6 +130,21 @@ pages' shared layout, stylesheet, content structure, and video-player
 classes/attributes are checked across the entire collection. Inspect the
 preview at desktop and phone widths when changing styles or layouts.
 
+Browser checks require Python 3.10 or newer. After building the site, run:
+
+```sh
+python3 -m pip install -r tests/browser/requirements.txt
+python3 -m playwright install chromium
+python3 -m unittest discover -s tests/browser -v
+```
+
+Set `SITE_OUTPUT` to test a build outside `_site`. The checks serve only that
+build on an ephemeral loopback port, exercise public pages at 1440px and 390px,
+check local assets, JavaScript errors, horizontal overflow, and article pagination,
+and save screenshots in `test-results/browser/`. External embeds and CDN requests
+are stubbed; the checks do not submit the contact form or test external services.
+Screenshots support human visual review, not pixel-perfect regression comparison.
+
 ## GitHub Pages publishing
 
 The workflow `.github/workflows/site.yml` builds pull requests without deploying.
@@ -133,18 +153,33 @@ first deployment, select **Settings → Pages → Build and deployment → Sourc
 GitHub Actions**. Keep the existing `dkhmelenko.com` custom domain and HTTPS setting.
 No hosting provider or DNS migration is required.
 
-A daily schedule at **06:23 UTC** refreshes Medium metadata, commits changed
-article data, then builds and deploys that new revision in the same run. The bot
-commit does not need to trigger another workflow. The `sync` job alone has
-repository write permission; deployment has Pages/OIDC permissions. Branch
-protection must allow these bot content commits, or the persistence step will
-fail visibly. Do not weaken branch protection automatically; use an approved
-content-update process if direct bot commits are disallowed.
+The separate **Refresh Medium articles** workflow runs daily at **06:23 UTC**
+or manually on the default branch. New RSS articles produce a PR from
+`automation/medium-articles`, changing only `_data/articles.json`. An existing
+open PR is updated, not duplicated. Unmerged additions are retained across runs;
+an unchanged feed does not produce a new PR or rewrite existing article metadata.
+The sync workflow never pushes article changes to the default branch, merges a
+PR, or deploys the site. A failed feed retains saved and pending articles.
 
-You can run **Build and publish site → Run workflow** on `master` to refresh
-manually. Scheduled workflows can be delayed, and GitHub may disable schedules
-after prolonged public-repository inactivity. A failed remote fetch still builds
-the previous valid archive. Running manually on another branch builds only.
+This uses the built-in `GITHUB_TOKEN`, with no additional token secret. In
+**Settings → Actions → General → Workflow permissions**, allow GitHub Actions to
+create and approve pull requests. GitHub places bot-triggered PR workflow runs
+behind an approval step: select **Approve workflows to run** on the article PR.
+This is the owner's chosen flow; no additional credentials or approval bypasses.
+See [GitHub's token rules](https://docs.github.com/en/actions/concepts/security/github_token#when-github_token-triggers-workflow-runs).
+
+Once approved, **Test and build Jekyll** runs importer tests, pagination tests,
+a production build, local links/assets verification, and desktop/mobile browser
+checks. Its artifacts include `browser-screenshots-<PR number>` for visual review
+and `site-preview-<PR number>` containing the built site, retained for 14 days.
+Review those results and merge the PR to publish. PR runs cannot deploy to Pages.
+To enforce successful checks before merging, require **Test and build Jekyll**
+in the default branch's protection rule; no branch settings are changed here.
+
+Run **Refresh Medium articles → Run workflow** to request an import, or **Build
+and publish site → Run workflow** to validate/publish the saved default-branch
+content. A manual build on another branch validates only. Scheduled runs may be
+delayed, and GitHub may disable schedules after prolonged repository inactivity.
 
 `CNAME`, `/feed.xml`, and dated legacy product URLs are retained. Old product
 pages redirect to `/products/`; home service/product/contact anchors still exist.

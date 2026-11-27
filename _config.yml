@@ -62,6 +62,7 @@ exclude:
   - docs
   - scripts
   - tests
+  - test-results
   - vendor
   - .bundle
   - .superpowers

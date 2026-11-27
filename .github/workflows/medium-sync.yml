@@ -1,0 +1,93 @@
+name: Refresh Medium articles
+
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: medium-article-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Propose new Medium articles
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      SYNC_BRANCH: automation/medium-articles
+      BASE_BRANCH: ${{ github.event.repository.default_branch }}
+      GH_REPO: ${{ github.repository }}
+      REPOSITORY_OWNER: ${{ github.repository_owner }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test importer
+        run: python3 -m unittest discover -s tests -v
+      - name: Retain articles from the open update PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PENDING_DATA="$RUNNER_TEMP/pending-medium-articles.json"
+          PENDING_BASE_DATA="$RUNNER_TEMP/pending-medium-base.json"
+          echo "PENDING_DATA=$PENDING_DATA" >> "$GITHUB_ENV"
+          echo "PENDING_BASE_DATA=$PENDING_BASE_DATA" >> "$GITHUB_ENV"
+          PR_NUMBER=$(gh api --method GET "repos/$GH_REPO/pulls" \
+            -f state=open -f base="$BASE_BRANCH" \
+            -f head="$REPOSITORY_OWNER:$SYNC_BRANCH" \
+            --jq '.[0].number // empty')
+          if [ -n "$PR_NUMBER" ]; then
+            git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+            git show FETCH_HEAD:_data/articles.json > "$PENDING_DATA"
+            MERGE_BASE=$(git merge-base HEAD FETCH_HEAD)
+            git show "$MERGE_BASE:_data/articles.json" > "$PENDING_BASE_DATA"
+          fi
+      - name: Import new articles
+        run: python3 scripts/sync_medium.py --pending-data "$PENDING_DATA" --pending-base-data "$PENDING_BASE_DATA"
+      # GITHUB_TOKEN is intentional: the owner approves PR checks in GitHub.
+      - name: Create or update the article PR
+        id: article-pr
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
+        with:
+          token: ${{ github.token }}
+          branch: ${{ env.SYNC_BRANCH }}
+          base: ${{ env.BASE_BRANCH }}
+          add-paths: _data/articles.json
+          commit-message: 'content: add new Medium article previews'
+          title: 'Add new Medium articles'
+          body: |
+            Adds newly discovered Medium articles to `_data/articles.json`.
+            Existing articles and curated previews are preserved, including
+            additions already waiting in this PR.
+
+            Select **Approve workflows to run** to start the PR checks:
+            - Importer and article pagination tests
+            - Production Jekyll build and local links/assets verification
+            - Desktop/mobile browser checks and screenshot artifacts
+
+            Review the screenshots in the check's artifacts before merging.
+            This PR is not automatically merged or deployed; publication follows merge.
+          delete-branch: true
+      - name: Summarize update
+        env:
+          PR_URL: ${{ steps.article-pr.outputs.pull-request-url }}
+          PR_OPERATION: ${{ steps.article-pr.outputs.pull-request-operation }}
+        run: |
+          if [ -n "$PR_URL" ]; then
+            echo "Article PR ($PR_OPERATION): $PR_URL" >> "$GITHUB_STEP_SUMMARY"
+            echo 'Approve the PR workflows in GitHub to run validation and capture screenshots.' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'No article changes to propose.' >> "$GITHUB_STEP_SUMMARY"
+          fi

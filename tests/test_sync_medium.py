@@ -90,6 +90,60 @@ class SyncTests(unittest.TestCase):
             self.assertFalse(medium.sync(url, self.data))
         self.assertEqual(self.read()[1], old)
 
+    def test_pending_pr_articles_survive_leaving_rss_and_base_edits_win(self):
+        old = self.cache()
+        pending_article = dict(id='123456abcdef', title='Pending article', date='2026-11-20',
+                               url='https://medium.com/@author/pending-123456abcdef',
+                               excerpt='Pending preview', subtitle='Original subtitle')
+        pending = self.data.parent / 'pending.json'
+        pending.write_text(json.dumps([dict(old, title='Outdated title'), pending_article]))
+        with server(feed(item())) as url:
+            self.assertTrue(medium.sync(url, self.data, pending_path=pending))
+            self.assertEqual(len(self.read()), 3)
+            self.assertEqual(self.read()[0], pending_article)
+            self.assertEqual(self.read()[-1], old)
+            before = self.data.read_bytes()
+            self.assertFalse(medium.sync(url, self.data, pending_path=pending))
+            self.assertEqual(self.data.read_bytes(), before)
+
+    def test_pending_pr_is_retained_when_rss_is_unavailable(self):
+        old = self.cache()
+        pending_article = dict(id='123456abcdef', title='Pending article', date='2026-11-20',
+                               url='https://medium.com/@author/pending-123456abcdef',
+                               excerpt='Pending preview')
+        pending = self.data.parent / 'pending.json'
+        pending.write_text(json.dumps([pending_article]))
+        with patch.object(medium, '_fetch', side_effect=medium.FeedError('unavailable')):
+            self.assertTrue(medium.sync('https://medium.com/feed/@author', self.data,
+                                        pending_path=pending))
+        self.assertEqual(self.read(), [pending_article, old])
+
+    def test_pending_pr_does_not_restore_articles_removed_from_the_base_branch(self):
+        kept = self.cache()
+        removed = dict(kept, id='removed', title='Removed article',
+                       url='https://medium.com/@author/removed-abcdef123456')
+        added = dict(kept, id='added', title='Pending article', date='2026-11-20',
+                     url='https://medium.com/@author/pending-123456abcdef')
+        pending = self.data.parent / 'pending.json'
+        baseline = self.data.parent / 'baseline.json'
+        pending.write_text(json.dumps([kept, removed, added]))
+        baseline.write_text(json.dumps([kept, removed]))
+        with patch.object(medium, '_fetch', return_value=[kept]):
+            self.assertTrue(medium.sync('https://medium.com/feed/@author', self.data,
+                                        pending_path=pending, pending_base_path=baseline))
+        self.assertEqual(self.read(), [added, kept])
+
+    def test_invalid_pending_pr_data_fails_before_network_or_mutation(self):
+        self.cache()
+        before = self.data.read_bytes()
+        pending = self.data.parent / 'pending.json'
+        pending.write_text('{invalid JSON')
+        with patch.object(medium, '_fetch') as fetch:
+            with self.assertRaises(ValueError):
+                medium.sync('https://medium.com/feed/@author', self.data, pending_path=pending)
+        fetch.assert_not_called()
+        self.assertEqual(self.data.read_bytes(), before)
+
     def test_deduplicates_tracking_variants_but_preserves_meaningful_query_ids(self):
         with server(feed(item(), item(url='https://www.medium.com/@author/new-story-abc123?ref=home'),
                          item(url='https://medium.com/p/abc123?p=meaningful&utm_medium=rss'))) as url:

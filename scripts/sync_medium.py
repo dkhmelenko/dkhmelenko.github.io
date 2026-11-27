@@ -242,7 +242,7 @@ def _atomic_write(path, records):
             temporary.unlink()
 
 
-def sync(feed_url, data_path, timeout=20):
+def sync(feed_url, data_path, timeout=20, pending_path=None, pending_base_path=None):
     """Import metadata, return whether changed, and keep valid cache on RSS errors.
 
     Invalid existing cache raises ValueError before contacting the remote server.
@@ -253,15 +253,23 @@ def sync(feed_url, data_path, timeout=20):
         raise ValueError('Timeout must be positive')
     path = Path(data_path)
     cached = _load_cache(path)
+    pending = _load_cache(Path(pending_path)) if pending_path is not None else []
+    if pending_base_path is not None:
+        pending_base = Path(pending_base_path)
+        if pending and not pending_base.is_file():
+            raise ValueError('Pending article baseline is missing')
+        baseline_ids = {_identity(record['url']) for record in _load_cache(pending_base)}
+        # Carry forward only PR additions, not older base entries intentionally removed.
+        pending = [record for record in pending if _identity(record['url']) not in baseline_ids]
     try:
         fresh = _fetch(feed_url, timeout)
     except FeedError as exc:
-        if not cached:
+        if not cached and not pending:
             raise
         print('Medium sync: {}; retaining cached articles'.format(exc), file=sys.stderr)
-        return False
+        fresh = []
     merged = {}
-    for record in cached + fresh:
+    for record in cached + pending + fresh:
         identity = _identity(record['url'])
         if identity not in merged:
             merged[identity] = record
@@ -277,9 +285,14 @@ def main(argv=None):
     parser.add_argument('--feed', default=DEFAULT_FEED)
     parser.add_argument('--data', default='_data/articles.json')
     parser.add_argument('--timeout', type=float, default=20)
+    parser.add_argument('--pending-data', type=Path,
+                        help='Retain unmerged article additions from an open automation PR')
+    parser.add_argument('--pending-base-data', type=Path,
+                        help='Article archive at the PR merge base, to identify only new additions')
     args = parser.parse_args(argv)
     try:
-        changed = sync(args.feed, args.data, timeout=args.timeout)
+        changed = sync(args.feed, args.data, timeout=args.timeout,
+                       pending_path=args.pending_data, pending_base_path=args.pending_base_data)
     except (FeedError, ValueError, OSError) as exc:
         print('Medium sync failed: ' + str(exc), file=sys.stderr)
         return 1
