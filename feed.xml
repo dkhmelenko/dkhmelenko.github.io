@@ -1,3 +1,16 @@
 ---
-layout: feed
+layout: null
 ---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }} — Articles</title>
+    <description>{{ site.description | xml_escape }}</description>
+    <link>{{ '/articles/' | absolute_url | xml_escape }}</link>
+    <atom:link href="{{ '/feed.xml' | absolute_url | xml_escape }}" rel="self" type="application/rss+xml" />
+    {% assign articles = site.data.articles | sort: 'date' | reverse %}
+    {% for article in articles %}
+    <item><title>{{ article.title | xml_escape }}</title><description>{{ article.excerpt | xml_escape }}</description><pubDate>{{ article.date | date_to_rfc822 }}</pubDate><link>{{ article.url | xml_escape }}</link><guid isPermaLink="true">{{ article.url | xml_escape }}</guid></item>
+    {% endfor %}
+  </channel>
+</rss>

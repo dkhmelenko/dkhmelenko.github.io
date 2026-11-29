@@ -1,0 +1,22 @@
+---
+title: Engineering Books, Courses & Templates
+heading: Products
+permalink: /products/
+eyebrow: Learn & build
+description: "Books, courses, and templates I've created to help engineers learn, build, and share their ideas."
+redirect_from:
+  - /2020/11/01/course-1/
+  - /2021/07/01/book-1/
+  - /2021/10/01/template-1/
+  - /2022/08/01/book-2/
+  - /2023/01/01/template-2/
+  - /2023/03/01/template-3/
+---
+<div class="product-grid">
+  {% for product in site.data.products %}
+  <article class="product-card product-card--{{ product.kind | slugify }}" id="{{ product.id | escape }}">
+    <a class="product-image" href="{{ product.url | escape }}" aria-label="View {{ product.title | escape }}"><img src="{{ product.image | relative_url }}" alt="{{ product.title | escape }} cover" loading="lazy" {% if product.kind == 'Book' %}width="768" height="1232"{% else %}width="400" height="300"{% endif %}></a>
+    <div class="product-content"><span class="product-kind">{{ product.kind | escape }}</span><h2><a href="{{ product.url | escape }}">{{ product.title | escape }}</a></h2><p>{{ product.description | escape }}</p><a class="text-link" href="{{ product.url | escape }}">{{ product.action | escape }}</a></div>
+  </article>
+  {% endfor %}
+</div>

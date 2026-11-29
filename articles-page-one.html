@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /articles/page/1/
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Articles</title>
+    <link rel="canonical" href="{{ '/articles/' | absolute_url }}">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="refresh" content="0; url={{ '/articles/' | relative_url }}">
+    <script>window.location.replace({{ '/articles/' | relative_url | jsonify }});</script>
+  </head>
+  <body>
+    <h1>Articles</h1>
+    <p><a href="{{ '/articles/' | relative_url }}">Continue to Articles</a></p>
+  </body>
+</html>

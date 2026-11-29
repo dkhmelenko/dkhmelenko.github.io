@@ -1,0 +1,11 @@
+main:
+  - title: About
+    url: /about/
+  - title: Talks
+    url: /talks/
+  - title: Articles
+    url: /articles/
+  - title: Products
+    url: /products/
+  - title: Services
+    url: /services/

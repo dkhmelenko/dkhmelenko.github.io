@@ -1,1 +1,10 @@
 .DS_Store
+/_site/
+/.bundle/
+/.jekyll-cache/
+/.sass-cache/
+/.jekyll-metadata
+/vendor/
+__pycache__/
+*.pyc
+/test-results/

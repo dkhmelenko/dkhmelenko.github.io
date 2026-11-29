@@ -1,0 +1,26 @@
+---
+layout: profile
+---
+<p class="entry-meta">{{ page.event | escape }} · {% include talk-date.html talk=page %}{% if page.location %} · {{ page.location | escape }}{% endif %}{% if page.language %} · {{ page.language | escape }}{% endif %}</p>
+<div class="reading-content">{{ content }}</div>
+{% assign video_id = page.recording | youtube_video_id %}
+{% assign external_recording = page.recording %}
+{% if video_id %}{% assign external_recording = nil %}{% endif %}
+{% if video_id %}
+<section class="talk-recording" aria-label="Talk recording">
+  <iframe class="talk-video-player" width="1280" height="720"
+    src="https://www.youtube-nocookie.com/embed/{{ video_id | escape }}"
+    title="{{ page.title | escape }} — recording" loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+</section>
+{% endif %}
+{% if page.slides or page.event_url or external_recording %}
+<div class="action-links">
+  {% if page.slides %}<a class="button button-primary" href="{{ page.slides | escape }}">View slides</a>{% endif %}
+  {% if page.event_url %}<a class="button button-secondary" href="{{ page.event_url | escape }}">Conference details</a>{% endif %}
+  {% if external_recording %}<a class="button button-secondary" href="{{ external_recording | escape }}">Watch recording</a>{% endif %}
+</div>
+{% endif %}
+<p class="back-link"><a href="{{ '/talks/' | relative_url }}">All talks & conferences</a></p>

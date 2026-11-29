@@ -1,0 +1,1140 @@
+[
+  {
+    "id": "115364dff89f",
+    "title": "Six Things I learned About AI while Preparing for AWS Certification",
+    "date": "2026-06-26",
+    "url": "https://levelup.gitconnected.com/six-things-i-learned-about-ai-while-preparing-for-aws-certification-115364dff89f",
+    "excerpt": "Lessons from AWS AI Practitioner preparation, covering prompting, model training, responsible AI, and choosing an approach for the problem.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "6223e938963b",
+    "title": "Designing Systems and Teams For Failure",
+    "date": "2025-12-30",
+    "url": "https://levelup.gitconnected.com/designing-systems-and-teams-for-failure-6223e938963b",
+    "excerpt": "How everyday engineering practices can prepare a team to respond when production systems fail.",
+    "publication": "Level Up Coding"
+  },
+  {
+    "id": "2a2a96d0cc8c",
+    "title": "Hidden Truth Why Identity Management Is Not Easy",
+    "date": "2025-07-11",
+    "url": "https://levelup.gitconnected.com/hidden-truth-why-identity-management-is-not-easy-2a2a96d0cc8c",
+    "excerpt": "A reality that is not straightforward and a possible solution",
+    "publication": "Level Up Coding",
+    "subtitle": "A reality that is not straightforward and a possible solution"
+  },
+  {
+    "id": "67388b586710",
+    "title": "Three Steps To Make Engineering in Startup Rock Solid",
+    "date": "2025-03-17",
+    "url": "https://levelup.gitconnected.com/three-steps-to-make-engineering-in-startup-rock-solid-67388b586710",
+    "excerpt": "Advice to upgrade software development level in a scale-up phase",
+    "image": "https://cdn-images-1.medium.com/max/2600/1*HNoTQ4_sys2WIWnyFpzzeg.jpeg",
+    "publication": "Level Up Coding",
+    "subtitle": "Advice to upgrade software development level in a scale-up phase"
+  },
+  {
+    "id": "4bbbf75a770d",
+    "title": "What Is the Problem with Python?",
+    "date": "2024-12-17",
+    "url": "https://levelup.gitconnected.com/what-is-the-problem-with-python-4bbbf75a770d",
+    "excerpt": "Be prepared for the challenges the Python can bring",
+    "image": "https://cdn-images-1.medium.com/max/2600/1*G0nlq3uvCo8muP5u1Lk_6Q.jpeg",
+    "publication": "Level Up Coding",
+    "subtitle": "Be prepared for the challenges the Python can bring"
+  },
+  {
+    "id": "157a35b2175b",
+    "title": "Avoid These Common Pitfalls in Background Task",
+    "date": "2024-11-25",
+    "url": "https://levelup.gitconnected.com/avoid-these-common-pitfalls-in-background-task-157a35b2175b",
+    "excerpt": "Three recommendations to implement background jobs smoothly",
+    "publication": "Level Up Coding",
+    "subtitle": "Three recommendations to implement background jobs smoothly"
+  },
+  {
+    "id": "966f7a3dc356",
+    "title": "How to Setup Monitoring In the Right Way",
+    "date": "2024-10-15",
+    "url": "https://levelup.gitconnected.com/how-to-setup-monitoring-in-the-right-way-966f7a3dc356",
+    "excerpt": "Make the health check beyond availability only",
+    "publication": "Level Up Coding",
+    "subtitle": "Make the health check beyond availability only"
+  },
+  {
+    "id": "04c3a13fd614",
+    "title": "These Design Patterns Will Cover 90% Needs",
+    "date": "2024-09-04",
+    "url": "https://levelup.gitconnected.com/these-design-patterns-will-cover-90-needs-04c3a13fd614",
+    "excerpt": "They are the basis of any application architecture",
+    "publication": "Level Up Coding",
+    "subtitle": "They are the basis of any application architecture"
+  },
+  {
+    "id": "de95088a83b8",
+    "title": "Elevate Your SQL Skills With These Commands",
+    "date": "2024-07-09",
+    "url": "https://levelup.gitconnected.com/elevate-your-sql-skills-with-these-commands-de95088a83b8",
+    "excerpt": "Learn how to work comfortably with data",
+    "publication": "Level Up Coding",
+    "subtitle": "Learn how to work comfortably with data"
+  },
+  {
+    "id": "349ee403c7dd",
+    "title": "How To Avoid Flaky Tests",
+    "date": "2024-05-28",
+    "url": "https://levelup.gitconnected.com/how-to-avoid-flaky-tests-349ee403c7dd",
+    "excerpt": "Common mistakes in the software architecture that make systems unstable",
+    "publication": "Level Up Coding",
+    "subtitle": "Common mistakes in the software architecture that make systems unstable"
+  },
+  {
+    "id": "7565480f12c5",
+    "title": "What Skills Are Important For Software Engineers",
+    "subtitle": "How to become an expert and collaborate successfully in your domain",
+    "date": "2024-03-30",
+    "url": "https://medium.com/@dkhmelenko/what-skills-are-important-for-software-engineers-7565480f12c5",
+    "excerpt": "How to become an expert and collaborate successfully in your domain"
+  },
+  {
+    "id": "34008988b1cb",
+    "title": "How to Build a Rock-Solid Payment System",
+    "subtitle": "Three tips for software engineers operating in the payment domain",
+    "date": "2024-03-24",
+    "url": "https://medium.com/@dkhmelenko/how-to-build-a-rock-solid-payment-system-34008988b1cb",
+    "excerpt": "Three tips for software engineers operating in the payment domain"
+  },
+  {
+    "id": "56ab4ef61c3a",
+    "title": "10 Services to Elevate Security for Your Application in AWS",
+    "subtitle": "Learn how to protect your data and build resilient solutions",
+    "date": "2024-02-14",
+    "url": "https://medium.com/@dkhmelenko/10-services-to-elevate-security-for-your-application-in-aws-56ab4ef61c3a",
+    "excerpt": "Learn how to protect your data and build resilient solutions"
+  },
+  {
+    "id": "45ebca35e77d",
+    "title": "Productivity Tips for VSCode",
+    "subtitle": "How to use the editor faster and achieve more",
+    "date": "2024-01-28",
+    "url": "https://medium.com/@dkhmelenko/productivity-tips-for-vscode-45ebca35e77d",
+    "excerpt": "How to use the editor faster and achieve more"
+  },
+  {
+    "id": "f661d9a2a6e7",
+    "title": "When Not to Use Exceptions",
+    "subtitle": "Learn how to handle errors properly and keep code clean",
+    "date": "2023-12-10",
+    "url": "https://medium.com/@dkhmelenko/when-not-to-use-exceptions-f661d9a2a6e7",
+    "excerpt": "Learn how to handle errors properly and keep code clean"
+  },
+  {
+    "id": "b3e5069cdc18",
+    "title": "Top 3 Advanced Linux Commands For Text Processing",
+    "subtitle": "Learn how to work with text data like a pro",
+    "date": "2023-10-31",
+    "url": "https://medium.com/@dkhmelenko/top-3-advanced-linux-commands-for-text-processing-b3e5069cdc18",
+    "excerpt": "Learn how to work with text data like a pro"
+  },
+  {
+    "id": "4545a97febad",
+    "title": "How To Make Your Scrum Processes Better",
+    "subtitle": "Advice to elevate daily team performance",
+    "date": "2023-10-26",
+    "url": "https://medium.com/@dkhmelenko/how-to-make-your-scrum-processes-better-4545a97febad",
+    "excerpt": "Advice to elevate daily team performance"
+  },
+  {
+    "id": "3555c2d42e65",
+    "title": "The Most Powerful Feature of Python",
+    "subtitle": "Learn how to make your code practical and elegant",
+    "date": "2023-09-28",
+    "url": "https://medium.com/@dkhmelenko/the-most-powerful-feature-of-python-3555c2d42e65",
+    "excerpt": "Learn how to make your code practical and elegant"
+  },
+  {
+    "id": "99f53e8d00f9",
+    "title": "How To Unify Development Environment",
+    "subtitle": "And keep every developer in the team happy",
+    "date": "2023-09-15",
+    "url": "https://medium.com/@dkhmelenko/how-to-unify-development-environment-99f53e8d00f9",
+    "excerpt": "And keep every developer in the team happy"
+  },
+  {
+    "id": "b27179d56d50",
+    "title": "How ChatGPT Helps Developers Every Day",
+    "subtitle": "Three ideas to start using AI for achieving professional excellence",
+    "date": "2023-08-04",
+    "url": "https://medium.com/@dkhmelenko/how-chatgpt-helps-developers-every-day-b27179d56d50",
+    "excerpt": "Three ideas to start using AI for achieving professional excellence"
+  },
+  {
+    "id": "1c7a8bce634a",
+    "title": "Why Home Assignment Is the Wrong Way to Assess Developers",
+    "subtitle": "Rethinking the common interview step",
+    "date": "2023-08-03",
+    "url": "https://medium.com/@dkhmelenko/why-home-assignment-is-the-wrong-way-to-assess-developers-1c7a8bce634a",
+    "excerpt": "Rethinking the common interview step"
+  },
+  {
+    "id": "55c267ca4c0",
+    "title": "Hiring Software Engineers Is Still Broken",
+    "subtitle": "Current problems and advice on how to fix them",
+    "date": "2023-07-22",
+    "url": "https://medium.com/@dkhmelenko/hiring-software-engineers-is-still-broken-55c267ca4c0",
+    "excerpt": "Current problems and advice on how to fix them"
+  },
+  {
+    "id": "666bf088625f",
+    "title": "How To Make Your Talk Memorable",
+    "subtitle": "Tips and tricks for successful public speaking",
+    "date": "2023-05-03",
+    "url": "https://medium.com/@dkhmelenko/how-to-make-your-talk-memorable-666bf088625f",
+    "excerpt": "Tips and tricks for successful public speaking"
+  },
+  {
+    "id": "257e966d230b",
+    "title": "Why Ruby Is Perfect Language to Learn Programming",
+    "subtitle": "3 reasons to build your next project in Ruby",
+    "date": "2023-04-11",
+    "url": "https://medium.com/@dkhmelenko/why-ruby-is-perfect-language-to-learn-programming-257e966d230b",
+    "excerpt": "3 reasons to build your next project in Ruby"
+  },
+  {
+    "id": "2d448fd85636",
+    "title": "6 Most Common Mistakes in Git",
+    "subtitle": "Advice on how to avoid recurrent engineering traps",
+    "date": "2023-04-04",
+    "url": "https://medium.com/@dkhmelenko/6-most-common-mistakes-in-git-2d448fd85636",
+    "excerpt": "Advice on how to avoid recurrent engineering traps"
+  },
+  {
+    "id": "c1569fbd7e6",
+    "title": "3 Must-Read Books to Expand Your Knowledge About Success",
+    "subtitle": "Sometimes we need to look from a different side to have a full picture",
+    "date": "2023-03-16",
+    "url": "https://medium.com/@dkhmelenko/3-must-read-books-to-expand-your-knowledge-about-success-c1569fbd7e6",
+    "excerpt": "Sometimes we need to look from a different side to have a full picture"
+  },
+  {
+    "id": "56b1c411a4a5",
+    "title": "How to Properly Build Soft Delete in SQL Database",
+    "subtitle": "Technical challenges and implementation details for the demanding feature",
+    "date": "2023-03-15",
+    "url": "https://medium.com/@dkhmelenko/how-to-properly-build-soft-delete-in-sql-database-56b1c411a4a5",
+    "excerpt": "Technical challenges and implementation details for the demanding feature"
+  },
+  {
+    "id": "fe1bd9f5b3b6",
+    "title": "3 Ideas Where To Sell Your Applications",
+    "subtitle": "Find your niche and ship the valuable product",
+    "date": "2023-02-25",
+    "url": "https://medium.com/@dkhmelenko/3-ideas-where-to-sell-your-applications-fe1bd9f5b3b6",
+    "excerpt": "Find your niche and ship the valuable product"
+  },
+  {
+    "id": "18543a9d7b29",
+    "title": "What We Learn From These 3 NASA Leadership Mistakes",
+    "subtitle": "Lessons modern leaders use as a daily mantra",
+    "date": "2023-02-17",
+    "url": "https://medium.com/@dkhmelenko/what-we-learn-from-these-3-nasa-leadership-mistakes-18543a9d7b29",
+    "excerpt": "Lessons modern leaders use as a daily mantra"
+  },
+  {
+    "id": "ba8617fa5d96",
+    "title": "5 Most Embarrassing But Extremely Costly Bugs",
+    "subtitle": "The learnings every developer should always remember",
+    "date": "2023-02-06",
+    "url": "https://medium.com/@dkhmelenko/5-most-embarrassing-but-extremely-costly-bugs-ba8617fa5d96",
+    "excerpt": "The learnings every developer should always remember"
+  },
+  {
+    "id": "4289d8bee1e5",
+    "title": "What Is GraphQL In Simple Words",
+    "subtitle": "And how it helps to scale up your system",
+    "date": "2023-01-29",
+    "url": "https://medium.com/@dkhmelenko/what-is-graphql-in-simple-words-4289d8bee1e5",
+    "excerpt": "And how it helps to scale up your system"
+  },
+  {
+    "id": "1a59ae5de0be",
+    "title": "5 Advanced Topics in Ruby on Rails",
+    "subtitle": "How to reach a senior level with the popular web framework",
+    "date": "2023-01-18",
+    "url": "https://medium.com/@dkhmelenko/5-advanced-topics-in-ruby-on-rails-1a59ae5de0be",
+    "excerpt": "How to reach a senior level with the popular web framework"
+  },
+  {
+    "id": "55a64d8ae528",
+    "title": "How Machine Learning Works in AWS",
+    "subtitle": "Discover cloud power to train your models",
+    "date": "2023-01-07",
+    "url": "https://medium.com/@dkhmelenko/how-machine-learning-works-in-aws-55a64d8ae528",
+    "excerpt": "Discover cloud power to train your models"
+  },
+  {
+    "id": "1bebb7819239",
+    "title": "Software Engineering Trends For 2023",
+    "subtitle": "How will the industry develop in the next year?",
+    "date": "2022-12-25",
+    "url": "https://medium.com/@dkhmelenko/software-engineering-trends-for-2023-1bebb7819239",
+    "excerpt": "How will the industry develop in the next year?"
+  },
+  {
+    "id": "f1f9b1d63c13",
+    "title": "5 Optimization Tips for Better Python Performance",
+    "subtitle": "Elevate the efficiency of your code to the next level",
+    "date": "2022-12-14",
+    "url": "https://medium.com/@dkhmelenko/5-optimization-tips-for-better-python-performance-f1f9b1d63c13",
+    "excerpt": "Elevate the efficiency of your code to the next level"
+  },
+  {
+    "id": "b73aab92674e",
+    "title": "6 Products Helping Me To Boost Productivity",
+    "subtitle": "These tools became a part of my everyday routine",
+    "date": "2022-12-07",
+    "url": "https://medium.com/@dkhmelenko/6-products-helping-me-to-boost-productivity-b73aab92674e",
+    "excerpt": "These tools became a part of my everyday routine"
+  },
+  {
+    "id": "3c6ce2ab15c3",
+    "title": "3 Skills to Become a Technical Lead",
+    "subtitle": "A guide to taking a new role in software engineering",
+    "date": "2022-11-28",
+    "url": "https://medium.com/@dkhmelenko/3-skills-to-become-a-technical-lead-3c6ce2ab15c3",
+    "excerpt": "A guide to taking a new role in software engineering"
+  },
+  {
+    "id": "846e43be087",
+    "title": "Are Apple Products Worth the Price?",
+    "subtitle": "Deep analysis of the product alternatives and the prices",
+    "date": "2022-11-04",
+    "url": "https://medium.com/@dkhmelenko/are-apple-products-worth-the-price-846e43be087",
+    "excerpt": "Deep analysis of the product alternatives and the prices"
+  },
+  {
+    "id": "8358852af925",
+    "title": "3 Easy AWS Services for Data Processing",
+    "subtitle": "Learn how to manage your data in the cloud simpler",
+    "date": "2022-10-25",
+    "url": "https://medium.com/@dkhmelenko/3-easy-aws-services-for-data-processing-8358852af925",
+    "excerpt": "Learn how to manage your data in the cloud simpler"
+  },
+  {
+    "id": "edaa3b831a0c",
+    "title": "How to Work Effectively with Types in Ruby",
+    "subtitle": "Advice about enhancements in your Ruby code",
+    "date": "2022-10-17",
+    "url": "https://medium.com/@dkhmelenko/how-to-work-effectively-with-types-in-ruby-edaa3b831a0c",
+    "excerpt": "Advice about enhancements in your Ruby code"
+  },
+  {
+    "id": "59a3d07203f0",
+    "title": "How to Choose Development Environment",
+    "subtitle": "An overview of possible options for development setup",
+    "date": "2022-10-15",
+    "url": "https://medium.com/@dkhmelenko/how-to-choose-development-environment-59a3d07203f0",
+    "excerpt": "An overview of possible options for development setup"
+  },
+  {
+    "id": "ea96eefca7a7",
+    "title": "What Is Next After Senior Developer?",
+    "subtitle": "Four ideas for your possible career expansion",
+    "date": "2022-10-02",
+    "url": "https://medium.com/@dkhmelenko/what-is-next-after-senior-developer-ea96eefca7a7",
+    "excerpt": "Four ideas for your possible career expansion"
+  },
+  {
+    "id": "51071c570170",
+    "title": "Three Stunning AI Services on AWS",
+    "subtitle": "And ideas on how to involve them in your next application",
+    "date": "2022-09-27",
+    "url": "https://medium.com/@dkhmelenko/three-stunning-ai-services-on-aws-51071c570170",
+    "excerpt": "And ideas on how to involve them in your next application"
+  },
+  {
+    "id": "23672fbd8dff",
+    "title": "10 Handy Methods in Ruby for Every Day",
+    "subtitle": "Tips on how to increase your productivity as a developer",
+    "date": "2022-09-16",
+    "url": "https://medium.com/@dkhmelenko/10-handy-methods-in-ruby-for-every-day-23672fbd8dff",
+    "excerpt": "Tips on how to increase your productivity as a developer"
+  },
+  {
+    "id": "29883772d78e",
+    "title": "3 Books To Improve Analytical Skills",
+    "subtitle": "Learn how to understand this world and make the right choices",
+    "date": "2022-09-05",
+    "url": "https://medium.com/@dkhmelenko/3-books-to-improve-analytical-skills-29883772d78e",
+    "excerpt": "Learn how to understand this world and make the right choices"
+  },
+  {
+    "id": "ab993867d4f2",
+    "title": "AWS Services You Did Not Know Exist",
+    "subtitle": "Discover new opportunities powered by machine learning",
+    "date": "2022-08-27",
+    "url": "https://medium.com/@dkhmelenko/aws-services-you-did-not-know-exist-ab993867d4f2",
+    "excerpt": "Discover new opportunities powered by machine learning"
+  },
+  {
+    "id": "4ad572c695df",
+    "title": "5 Ideas for GitHub Actions",
+    "subtitle": "Bring more automation to your projects",
+    "date": "2022-08-19",
+    "url": "https://medium.com/@dkhmelenko/5-ideas-for-github-actions-4ad572c695df",
+    "excerpt": "Bring more automation to your projects"
+  },
+  {
+    "id": "aaf2eb80551",
+    "title": "4 Productivity Tools for Software Developers",
+    "subtitle": "How to elevate your performance even higher",
+    "date": "2022-08-16",
+    "url": "https://medium.com/@dkhmelenko/4-productivity-tools-for-software-developers-aaf2eb80551",
+    "excerpt": "How to elevate your performance even higher"
+  },
+  {
+    "id": "d2bf0d8a4407",
+    "title": "3 Features To Launch Successful Product",
+    "subtitle": "These components will make your digital business outstanding",
+    "date": "2022-08-08",
+    "url": "https://medium.com/@dkhmelenko/3-features-to-launch-successful-product-d2bf0d8a4407",
+    "excerpt": "These components will make your digital business outstanding"
+  },
+  {
+    "id": "f3df266f2dae",
+    "title": "This Is Why Developers Choose Visual Studio Code",
+    "subtitle": "Reasons how a text editor won the hearts of many engineers",
+    "date": "2022-07-30",
+    "url": "https://medium.com/@dkhmelenko/this-is-why-developers-choose-visual-studio-code-f3df266f2dae",
+    "excerpt": "Reasons how a text editor won the hearts of many engineers"
+  },
+  {
+    "id": "c699ef2e3f4d",
+    "title": "The Reason Why Recession Will Not Impact Software Developers?",
+    "subtitle": "Thoughts about the future outlook in the IT industry",
+    "date": "2022-07-23",
+    "url": "https://medium.com/@dkhmelenko/the-reason-why-recession-will-not-impact-software-developers-c699ef2e3f4d",
+    "excerpt": "Thoughts about the future outlook in the IT industry"
+  },
+  {
+    "id": "337a1e0b4398",
+    "title": "3 Essential Steps for Scaling Any Application",
+    "subtitle": "Get ready for massive traffic and millions of active users",
+    "date": "2022-07-19",
+    "url": "https://medium.com/@dkhmelenko/3-essential-steps-for-scaling-any-application-337a1e0b4398",
+    "excerpt": "Get ready for massive traffic and millions of active users"
+  },
+  {
+    "id": "345e00fd886d",
+    "title": "Is Social Engineering a Serious Treat?",
+    "subtitle": "How the digital world deals with raising challenges",
+    "date": "2022-07-13",
+    "url": "https://medium.com/@dkhmelenko/is-social-engineering-a-serious-treat-345e00fd886d",
+    "excerpt": "How the digital world deals with raising challenges"
+  },
+  {
+    "id": "7168c50e85e",
+    "title": "How Analytical Database Actually Works",
+    "subtitle": "Strong reasons why the internals are different",
+    "date": "2022-07-08",
+    "url": "https://medium.com/@dkhmelenko/how-analytical-database-actually-works-7168c50e85e",
+    "excerpt": "Strong reasons why the internals are different"
+  },
+  {
+    "id": "fbb0c11dde14",
+    "title": "5 Project Ideas for Raspberry Pi",
+    "subtitle": "Blow off the dust from the famous mini-computer and make use of it",
+    "date": "2022-07-01",
+    "url": "https://medium.com/@dkhmelenko/5-project-ideas-for-raspberry-pi-fbb0c11dde14",
+    "excerpt": "Blow off the dust from the famous mini-computer and make use of it"
+  },
+  {
+    "id": "9d40f5d6dff9",
+    "title": "5 Reasons to Love Python and One to Dislike",
+    "subtitle": "The causes that took the attention of millions to Python",
+    "date": "2022-06-27",
+    "url": "https://medium.com/@dkhmelenko/5-reasons-to-love-python-and-one-to-dislike-9d40f5d6dff9",
+    "excerpt": "The causes that took the attention of millions to Python"
+  },
+  {
+    "id": "28c2462913c5",
+    "title": "3 Revolutionary Things That Changed Software Development",
+    "subtitle": "Concepts that are successfully being used widely until now",
+    "date": "2022-05-11",
+    "url": "https://medium.com/@dkhmelenko/3-revolutionary-things-that-changed-software-development-28c2462913c5",
+    "excerpt": "Concepts that are successfully being used widely until now"
+  },
+  {
+    "id": "37fc168372cd",
+    "title": "Why Twitter Sale Is For The Better",
+    "subtitle": "How buying Twitter by Elon Musk will change the product",
+    "date": "2022-05-01",
+    "url": "https://medium.com/@dkhmelenko/why-twitter-sale-is-for-the-better-37fc168372cd",
+    "excerpt": "How buying Twitter by Elon Musk will change the product"
+  },
+  {
+    "id": "d4d14b45d33c",
+    "title": "Storage Options on AWS: S3 and RDS",
+    "subtitle": "Everything to know about storage variants in the cloud",
+    "date": "2022-04-27",
+    "url": "https://medium.com/@dkhmelenko/storage-options-on-aws-s3-and-rds-d4d14b45d33c",
+    "excerpt": "Everything to know about storage variants in the cloud"
+  },
+  {
+    "id": "27f9aff570b6",
+    "title": "Storage Options on AWS: Instance Store, Elastic Block Storage, and Elastic File System",
+    "subtitle": "Everything to know about storage variants in the cloud",
+    "date": "2022-04-13",
+    "url": "https://medium.com/@dkhmelenko/storage-options-on-aws-instance-store-elastic-block-storage-and-elastic-file-system-27f9aff570b6",
+    "excerpt": "Everything to know about storage variants in the cloud"
+  },
+  {
+    "id": "2e33a0112d92",
+    "title": "How to Deal with Changes",
+    "subtitle": "Practical tips on change management in business life",
+    "date": "2022-04-01",
+    "url": "https://medium.com/@dkhmelenko/how-to-deal-with-changes-2e33a0112d92",
+    "excerpt": "Practical tips on change management in business life"
+  },
+  {
+    "id": "aeba67b86a02",
+    "title": "What is Multi-Column Index, Anyway?",
+    "subtitle": "Everything you didn’t know about indexing in databases",
+    "date": "2022-03-23",
+    "url": "https://medium.com/@dkhmelenko/what-is-multi-column-index-anyway-aeba67b86a02",
+    "excerpt": "Everything you didn’t know about indexing in databases"
+  },
+  {
+    "id": "8feb5af2265e",
+    "title": "3 Books to Level Up as a Leader",
+    "subtitle": "Insights for software engineers to progress into leadership positions",
+    "date": "2022-03-16",
+    "url": "https://medium.com/@dkhmelenko/3-books-to-level-up-as-a-leader-8feb5af2265e",
+    "excerpt": "Insights for software engineers to progress into leadership positions"
+  },
+  {
+    "id": "7849df8714b0",
+    "title": "Leave Aside Git Checkout. Consider Git Switch for a Change",
+    "subtitle": "Switch between branches without checking out",
+    "date": "2022-03-09",
+    "url": "https://medium.com/@dkhmelenko/leave-aside-git-checkout-consider-git-switch-for-a-change-7849df8714b0",
+    "excerpt": "Switch between branches without checking out"
+  },
+  {
+    "id": "1805cc85bf42",
+    "title": "3 Things You Might Not Know About PostgreSQL",
+    "subtitle": "Advance your knowledge about the popular database",
+    "date": "2022-02-21",
+    "url": "https://medium.com/@dkhmelenko/3-things-you-might-not-know-about-postgresql-1805cc85bf42",
+    "excerpt": "Advance your knowledge about the popular database"
+  },
+  {
+    "id": "ed788ad86ce",
+    "title": "Popular Cloud Architectures for Everyday",
+    "subtitle": "Learn how to design modern solid applications",
+    "date": "2022-02-08",
+    "url": "https://medium.com/@dkhmelenko/popular-cloud-architectures-for-everyday-ed788ad86ce",
+    "excerpt": "Learn how to design modern solid applications"
+  },
+  {
+    "id": "2407004fddd9",
+    "title": "Why Hiring Developers Is Different Across Tech Companies?",
+    "subtitle": "And how to prepare properly for the interview",
+    "date": "2022-02-04",
+    "url": "https://medium.com/@dkhmelenko/why-hiring-developers-is-different-across-tech-companies-2407004fddd9",
+    "excerpt": "And how to prepare properly for the interview"
+  },
+  {
+    "id": "9466f37aa143",
+    "title": "3 Best Hobbies for Developers",
+    "subtitle": "Ideas for spending free time pragmatically and creatively",
+    "date": "2022-01-25",
+    "url": "https://medium.com/@dkhmelenko/3-best-hobbies-for-developers-9466f37aa143",
+    "excerpt": "Ideas for spending free time pragmatically and creatively"
+  },
+  {
+    "id": "2b342ef0e01f",
+    "title": "Skills Every Developer Must Have in 2022",
+    "subtitle": "Everything you need to know to succeed in this year",
+    "date": "2022-01-18",
+    "url": "https://medium.com/@dkhmelenko/skills-every-developer-must-have-in-2022-2b342ef0e01f",
+    "excerpt": "Everything you need to know to succeed in this year"
+  },
+  {
+    "id": "9549e7e865da",
+    "title": "How Monitoring Works on AWS",
+    "subtitle": "Everything you need to know about logs on the cloud",
+    "date": "2022-01-12",
+    "url": "https://medium.com/@dkhmelenko/how-monitoring-works-on-aws-9549e7e865da",
+    "excerpt": "Everything you need to know about logs on the cloud"
+  },
+  {
+    "id": "9ce0893db25c",
+    "title": "Why IAM is The Most Valuable AWS Service?",
+    "subtitle": "The power of control and security in the cloud",
+    "date": "2021-12-20",
+    "url": "https://medium.com/@dkhmelenko/why-iam-is-the-most-valuable-aws-service-9ce0893db25c",
+    "excerpt": "The power of control and security in the cloud"
+  },
+  {
+    "id": "75074e63fee0",
+    "title": "Why AWS Turns New Direction?",
+    "subtitle": "The reasons why the cloud is supportive for businesses",
+    "date": "2021-12-11",
+    "url": "https://medium.com/@dkhmelenko/why-aws-turns-new-direction-75074e63fee0",
+    "excerpt": "The reasons why the cloud is supportive for businesses"
+  },
+  {
+    "id": "4508e4207b15",
+    "title": "Why Developers Don’t Like Scrum",
+    "subtitle": "The real struggles in teams and how to resolve them",
+    "date": "2021-12-03",
+    "url": "https://medium.com/@dkhmelenko/why-developers-dont-like-scrum-4508e4207b15",
+    "excerpt": "The real struggles in teams and how to resolve them"
+  },
+  {
+    "id": "d29863031ad4",
+    "title": "3 Coding Mistakes Everybody Makes at Least Once",
+    "subtitle": "Learn from the mistakes of others",
+    "date": "2021-11-24",
+    "url": "https://medium.com/@dkhmelenko/3-coding-mistakes-everybody-makes-at-least-once-d29863031ad4",
+    "excerpt": "Learn from the mistakes of others"
+  },
+  {
+    "id": "69ed0b429528",
+    "title": "How to Choose Services for Cloud Application",
+    "subtitle": "A guiding template to get all answers in 10 minutes",
+    "date": "2021-11-18",
+    "url": "https://medium.com/@dkhmelenko/how-to-choose-services-for-cloud-application-69ed0b429528",
+    "excerpt": "A guiding template to get all answers in 10 minutes"
+  },
+  {
+    "id": "e4cb0401c465",
+    "title": "How to Build an API in 10 Minutes?",
+    "subtitle": "A promising service to boost engineering efficiency",
+    "date": "2021-11-16",
+    "url": "https://medium.com/@dkhmelenko/how-to-build-an-api-in-10-minutes-e4cb0401c465",
+    "excerpt": "A promising service to boost engineering efficiency"
+  },
+  {
+    "id": "d0dff2fe6ab8",
+    "title": "A Week in the Life of a Software Engineer at a Product Company",
+    "subtitle": "Insights on how developer’s schedule looks like",
+    "date": "2021-11-10",
+    "url": "https://medium.com/@dkhmelenko/a-week-in-the-life-of-a-software-engineer-at-a-product-company-d0dff2fe6ab8",
+    "excerpt": "Insights on how developer’s schedule looks like"
+  },
+  {
+    "id": "e9ea362c4c47",
+    "title": "4 Important Network Components on AWS",
+    "subtitle": "Services to make your application rock solid",
+    "date": "2021-11-02",
+    "url": "https://medium.com/@dkhmelenko/4-important-network-components-on-aws-e9ea362c4c47",
+    "excerpt": "Services to make your application rock solid"
+  },
+  {
+    "id": "d111b96aba50",
+    "title": "3 Books That Change Your Vision For Better",
+    "subtitle": "Start looking at many things from a different angle",
+    "date": "2021-10-25",
+    "url": "https://medium.com/@dkhmelenko/3-books-that-change-your-vision-for-better-d111b96aba50",
+    "excerpt": "Start looking at many things from a different angle"
+  },
+  {
+    "id": "774f245c368e",
+    "title": "A Unique Approach to Make Infrastructure As Code in Python with the AWS Cloud Development Kit",
+    "subtitle": "A revolutionary concept to set up configurations with a programming language.",
+    "date": "2021-10-15",
+    "url": "https://medium.com/@dkhmelenko/unique-approach-to-make-infrastructure-as-code-in-python-774f245c368e",
+    "excerpt": "A revolutionary concept to set up configurations with a programming language."
+  },
+  {
+    "id": "878303448991",
+    "title": "How To Improve Performance of Any Application",
+    "subtitle": "4 best practices software engineers love",
+    "date": "2021-10-12",
+    "url": "https://medium.com/@dkhmelenko/how-to-improve-performance-of-any-application-878303448991",
+    "excerpt": "4 best practices software engineers love"
+  },
+  {
+    "id": "dff33594c3e4",
+    "title": "How To Increase Your Creativity in Engineering",
+    "subtitle": "4 steps to reach a new level of inspiration",
+    "date": "2021-09-30",
+    "url": "https://medium.com/@dkhmelenko/how-to-increase-your-creativity-in-engineering-dff33594c3e4",
+    "excerpt": "4 steps to reach a new level of inspiration"
+  },
+  {
+    "id": "36e6a187123c",
+    "title": "What is a Content Delivery Network (CDN)?",
+    "subtitle": "How to make users happy by loading websites faster",
+    "date": "2021-09-29",
+    "url": "https://medium.com/@dkhmelenko/what-is-a-content-delivery-network-cdn-36e6a187123c",
+    "excerpt": "How to make users happy by loading websites faster"
+  },
+  {
+    "id": "6d29dfbd4464",
+    "title": "3 Solid Trends For Software Engineer",
+    "subtitle": "Technologies that got the attention of engineers in 2021",
+    "date": "2021-09-24",
+    "url": "https://medium.com/@dkhmelenko/3-solid-trends-for-software-engineer-6d29dfbd4464",
+    "excerpt": "Technologies that got the attention of engineers in 2021"
+  },
+  {
+    "id": "bf8d673d3ed8",
+    "title": "3 Engineering Concepts To Boost Software Quality",
+    "subtitle": "Solved complex challenges and save hours of work time",
+    "date": "2021-09-13",
+    "url": "https://medium.com/@dkhmelenko/3-engineering-concepts-to-boost-software-quality-bf8d673d3ed8",
+    "excerpt": "Solved complex challenges and save hours of work time"
+  },
+  {
+    "id": "86937fef742",
+    "title": "3 Essential Computational Powers on AWS",
+    "subtitle": "Including the great features they have",
+    "date": "2021-09-03",
+    "url": "https://medium.com/@dkhmelenko/3-essential-computational-powers-on-aws-86937fef742",
+    "excerpt": "Including the great features they have"
+  },
+  {
+    "id": "67323525f359",
+    "title": "Why Working Two Full-Time Jobs Is Not Bad",
+    "subtitle": "Or how to benefit in a new remote era",
+    "date": "2021-08-26",
+    "url": "https://medium.com/@dkhmelenko/why-working-two-full-time-jobs-is-not-bad-67323525f359",
+    "excerpt": "Or how to benefit in a new remote era"
+  },
+  {
+    "id": "c636e3343b8f",
+    "title": "Why Ruby on Rails Will Not Die Anytime Soon",
+    "subtitle": "3 reasons why a popular web framework still attracts engineers",
+    "date": "2021-08-24",
+    "url": "https://medium.com/@dkhmelenko/why-ruby-on-rails-will-not-die-anytime-soon-c636e3343b8f",
+    "excerpt": "3 reasons why a popular web framework still attracts engineers"
+  },
+  {
+    "id": "d84a1dbae6f7",
+    "title": "Everything You Need To Know About AWS Encryption",
+    "subtitle": "Your chance to build a thoroughly secure application",
+    "date": "2021-08-18",
+    "url": "https://medium.com/@dkhmelenko/everything-you-need-to-know-about-aws-encryption-d84a1dbae6f7",
+    "excerpt": "Your chance to build a thoroughly secure application"
+  },
+  {
+    "id": "11a7f8f55975",
+    "title": "5 Advanced Features of AWS S3 That Are Hidden From Developers",
+    "subtitle": "Gain more performance and security for lower costs",
+    "date": "2021-08-12",
+    "url": "https://medium.com/@dkhmelenko/5-advanced-features-of-aws-s3-that-are-hidden-from-developers-11a7f8f55975",
+    "excerpt": "Gain more performance and security for lower costs"
+  },
+  {
+    "id": "2f7a70632fa4",
+    "title": "4 Most Common Mistakes of Every Developer",
+    "subtitle": "And ways to avoid them",
+    "date": "2021-08-09",
+    "url": "https://medium.com/@dkhmelenko/4-most-common-mistakes-of-every-developer-2f7a70632fa4",
+    "excerpt": "And ways to avoid them"
+  },
+  {
+    "id": "3e79eb8f7ad",
+    "title": "Is Aurora Serverless Worth It?",
+    "subtitle": "A short analysis of an on-demand version of the popular database on AWS",
+    "date": "2021-07-19",
+    "url": "https://medium.com/@dkhmelenko/is-aurora-serverless-worth-it-3e79eb8f7ad",
+    "excerpt": "A short analysis of an on-demand version of the popular database on AWS"
+  },
+  {
+    "id": "9a82f59de22d",
+    "title": "Mobile Development Trends To Adopt in 2021",
+    "subtitle": "Follow them to build your next application",
+    "date": "2021-07-14",
+    "url": "https://medium.com/@dkhmelenko/mobile-development-trends-to-adopt-in-2021-9a82f59de22d",
+    "excerpt": "Follow them to build your next application"
+  },
+  {
+    "id": "71c6ca53af2d",
+    "title": "What Is Database Partitioning?",
+    "subtitle": "Explore a technique for improving database performance",
+    "date": "2021-07-13",
+    "url": "https://medium.com/@dkhmelenko/what-is-database-partitioning-71c6ca53af2d",
+    "excerpt": "Explore a technique for improving database performance"
+  },
+  {
+    "id": "c709467317a1",
+    "title": "What Is Wrong With Android Development?",
+    "subtitle": "Every Android developer suffers from these problems",
+    "date": "2021-06-29",
+    "url": "https://medium.com/@dkhmelenko/what-is-wrong-with-android-development-c709467317a1",
+    "excerpt": "Every Android developer suffers from these problems"
+  },
+  {
+    "id": "15b841cbc80e",
+    "title": "One Software Developer Personality Everyone Loves To Work With",
+    "subtitle": "A guide to how to succeed at any workplace",
+    "date": "2021-06-22",
+    "url": "https://medium.com/@dkhmelenko/one-software-developer-personality-everyone-loves-to-work-with-15b841cbc80e",
+    "excerpt": "A guide to how to succeed at any workplace"
+  },
+  {
+    "id": "3828a506f628",
+    "title": "4 Truths People Don’t Know About Making Video Course",
+    "subtitle": "Lessons to succeed as an online instructor",
+    "date": "2021-06-16",
+    "url": "https://medium.com/@dkhmelenko/4-truths-people-dont-know-about-making-video-course-3828a506f628",
+    "excerpt": "Lessons to succeed as an online instructor"
+  },
+  {
+    "id": "86748b5bcb5",
+    "title": "What Is a Graph Database Anyway?",
+    "subtitle": "Explaining a complex concept in simple words",
+    "date": "2021-06-09",
+    "url": "https://medium.com/@dkhmelenko/what-is-graph-database-anyway-86748b5bcb5",
+    "excerpt": "Explaining a complex concept in simple words"
+  },
+  {
+    "id": "e488d8616184",
+    "title": "4 Ways To Save Money on AWS",
+    "subtitle": "Let’s optimize your resources to maximize benefits",
+    "date": "2021-06-04",
+    "url": "https://medium.com/@dkhmelenko/4-ways-to-save-money-on-aws-e488d8616184",
+    "excerpt": "Let’s optimize your resources to maximize benefits"
+  },
+  {
+    "id": "7dacb9103857",
+    "title": "3 Embarrassing Software Engineering Fails No One Shares",
+    "subtitle": "The biggest mistakes I made in my career — and what I learned",
+    "date": "2021-05-27",
+    "url": "https://medium.com/@dkhmelenko/3-embarrassing-software-engineering-fails-no-one-shares-7dacb9103857",
+    "excerpt": "The biggest mistakes I made in my career — and what I learned"
+  },
+  {
+    "id": "875457b6f309",
+    "title": "Top 5 AWS Services To Launch Any Project",
+    "subtitle": "Utilize cloud capabilities to the maximum",
+    "date": "2021-05-20",
+    "url": "https://medium.com/@dkhmelenko/top-5-aws-services-to-launch-any-project-875457b6f309",
+    "excerpt": "Utilize cloud capabilities to the maximum"
+  },
+  {
+    "id": "d13e2a9b0abc",
+    "title": "One Solid Way To Reload App Contents Without Long Polling",
+    "subtitle": "WebSockets and long polling are good, but here’s a better alternative",
+    "date": "2021-05-17",
+    "url": "https://medium.com/@dkhmelenko/one-solid-way-to-reload-app-contents-without-long-polling-d13e2a9b0abc",
+    "excerpt": "WebSockets and long polling are good, but here’s a better alternative"
+  },
+  {
+    "id": "85657879b138",
+    "title": "What’s a Load Balancer?",
+    "subtitle": "Discover how to handle network traffic efficiently",
+    "date": "2021-05-13",
+    "url": "https://medium.com/@dkhmelenko/whats-a-load-balancer-85657879b138",
+    "excerpt": "Discover how to handle network traffic efficiently"
+  },
+  {
+    "id": "3ed79973e92a",
+    "title": "3 Ways To Learn Faster Than Ever",
+    "subtitle": "Get more knowledge in a limited time",
+    "date": "2021-05-03",
+    "url": "https://medium.com/@dkhmelenko/3-ways-to-learn-faster-than-ever-3ed79973e92a",
+    "excerpt": "Get more knowledge in a limited time"
+  },
+  {
+    "id": "901e4a06b2e7",
+    "title": "4 Effective Methods to Beat Spammers",
+    "subtitle": "Making the Internet a safe and friendly place to be",
+    "date": "2021-04-30",
+    "url": "https://medium.com/@dkhmelenko/4-effective-methods-to-beat-spammers-901e4a06b2e7",
+    "excerpt": "Making the Internet a safe and friendly place to be"
+  },
+  {
+    "id": "ee0b70787bd3",
+    "title": "13 Must-Know Bash Commands for Developers",
+    "subtitle": "Boost your engineering efficiency",
+    "date": "2021-04-21",
+    "url": "https://medium.com/@dkhmelenko/13-must-know-bash-commands-for-developers-ee0b70787bd3",
+    "excerpt": "Boost your engineering efficiency"
+  },
+  {
+    "id": "c07db236b367",
+    "title": "The 2 Types of Technical Documentation That Developers Love",
+    "subtitle": "And why they matter for product growth and scalability",
+    "date": "2021-04-14",
+    "url": "https://medium.com/@dkhmelenko/the-2-types-of-technical-documentation-that-developers-love-c07db236b367",
+    "excerpt": "And why they matter for product growth and scalability"
+  },
+  {
+    "id": "a92ad191df20",
+    "title": "How Database Replication Works",
+    "subtitle": "And why it is crucial for your data",
+    "date": "2021-03-30",
+    "url": "https://medium.com/@dkhmelenko/how-database-replication-works-a92ad191df20",
+    "excerpt": "And why it is crucial for your data"
+  },
+  {
+    "id": "fa9fdf3d9168",
+    "title": "3 Advanced Git Commands You Might Not Know",
+    "subtitle": "Track the action history, find when things got broken, and more",
+    "date": "2021-03-25",
+    "url": "https://medium.com/@dkhmelenko/3-advanced-git-commands-you-might-not-know-fa9fdf3d9168",
+    "excerpt": "Track the action history, find when things got broken, and more"
+  },
+  {
+    "id": "73dbcb5d0a85",
+    "title": "When To and When Not To Use Functional Programming",
+    "subtitle": "Master the idea behind writing compact code with functions",
+    "date": "2021-03-16",
+    "url": "https://medium.com/@dkhmelenko/when-and-when-not-to-use-functional-programming-73dbcb5d0a85",
+    "excerpt": "Master the idea behind writing compact code with functions"
+  },
+  {
+    "id": "43f785436653",
+    "title": "3 Leadership Principles for Software Engineers",
+    "subtitle": "You have to look beyond programming",
+    "date": "2021-03-08",
+    "url": "https://medium.com/@dkhmelenko/3-leadership-principles-for-software-engineers-43f785436653",
+    "excerpt": "You have to look beyond programming"
+  },
+  {
+    "id": "df16de9d9bc1",
+    "title": "What Is a Database Transaction?",
+    "subtitle": "Discover how high-load systems manage data",
+    "date": "2021-03-02",
+    "url": "https://medium.com/@dkhmelenko/what-is-a-database-transaction-df16de9d9bc1",
+    "excerpt": "Discover how high-load systems manage data"
+  },
+  {
+    "id": "1a303b98b2e5",
+    "title": "3 Books To Advance Your Career as a Developer",
+    "subtitle": "A learning path from junior to senior",
+    "date": "2021-02-23",
+    "url": "https://medium.com/@dkhmelenko/3-books-to-advance-your-career-as-a-developer-1a303b98b2e5",
+    "excerpt": "A learning path from junior to senior"
+  },
+  {
+    "id": "975060150b3a",
+    "title": "3 Prominent Python Features You Should Know",
+    "subtitle": "Level up your coding skills as a Python developer",
+    "date": "2021-02-17",
+    "url": "https://medium.com/@dkhmelenko/3-prominent-python-features-you-should-know-975060150b3a",
+    "excerpt": "Level up your coding skills as a Python developer"
+  },
+  {
+    "id": "ba6e19e75169",
+    "title": "How Database Indexing Actually Works",
+    "subtitle": "A brief overview of a powerful concept",
+    "date": "2021-02-11",
+    "url": "https://medium.com/@dkhmelenko/how-database-indexing-actually-works-ba6e19e75169",
+    "excerpt": "A brief overview of a powerful concept"
+  },
+  {
+    "id": "d1942df516a0",
+    "title": "3 Data Structures to Pass Coding Interview",
+    "subtitle": "Master using them to solve the majority of challenges",
+    "date": "2021-01-26",
+    "url": "https://medium.com/@dkhmelenko/3-data-structures-to-pass-coding-interview-d1942df516a0",
+    "excerpt": "Master using them to solve the majority of challenges"
+  },
+  {
+    "id": "c8d861ef50df",
+    "title": "3 Simple Habits To Boost Your Coding Skills",
+    "subtitle": "Achieve excellence as a software developer",
+    "date": "2021-01-20",
+    "url": "https://medium.com/@dkhmelenko/3-simple-habits-to-boost-your-coding-skills-c8d861ef50df",
+    "excerpt": "Achieve excellence as a software developer"
+  },
+  {
+    "id": "8696d150d5c4",
+    "title": "Increase Chances of New Offer as Developer",
+    "subtitle": "Leave a good impression on your technical interview",
+    "date": "2021-01-13",
+    "url": "https://medium.com/@dkhmelenko/increase-chances-of-new-offer-as-developer-8696d150d5c4",
+    "excerpt": "Leave a good impression on your technical interview"
+  },
+  {
+    "id": "490d225e6446",
+    "title": "Create a Deployment Setup on AWS in 10 Minutes",
+    "subtitle": "Take your app live sooner",
+    "date": "2021-01-07",
+    "url": "https://medium.com/@dkhmelenko/create-a-deployment-setup-on-aws-in-10-minutes-490d225e6446",
+    "excerpt": "Take your app live sooner"
+  },
+  {
+    "id": "bb220784213e",
+    "title": "Why You Should Avoid Making Own App",
+    "subtitle": "3 reasons to focus rather on the web world than on mobile",
+    "date": "2020-12-22",
+    "url": "https://medium.com/@dkhmelenko/why-you-should-avoid-making-own-app-bb220784213e",
+    "excerpt": "3 reasons to focus rather on the web world than on mobile"
+  },
+  {
+    "id": "5e0985fd83b9",
+    "title": "4 Automation Ideas for Developers",
+    "subtitle": "And focus rather on solving real problems",
+    "date": "2020-12-13",
+    "url": "https://medium.com/@dkhmelenko/4-automation-ideas-for-developers-5e0985fd83b9",
+    "excerpt": "And focus rather on solving real problems"
+  },
+  {
+    "id": "d9fbfca76c68",
+    "title": "2 Ideas to Make Daily Scrum Efficient",
+    "subtitle": "Forget about 3 regular questions of every daily stand up",
+    "date": "2020-12-01",
+    "url": "https://medium.com/@dkhmelenko/2-ideas-to-make-daily-scrum-efficient-d9fbfca76c68",
+    "excerpt": "Forget about 3 regular questions of every daily stand up"
+  },
+  {
+    "id": "c9ae10a3cd21",
+    "title": "How to Set Up a Deployment Pipeline on AWS",
+    "subtitle": "Continuous delivery with GitHub Actions",
+    "date": "2020-11-19",
+    "url": "https://medium.com/@dkhmelenko/how-to-set-up-a-deployment-pipeline-on-aws-c9ae10a3cd21",
+    "excerpt": "Continuous delivery with GitHub Actions"
+  },
+  {
+    "id": "2c82445bda95",
+    "title": "3 Technical Skills Every Developer Must Have",
+    "subtitle": "And none of them is a programming language",
+    "date": "2020-11-07",
+    "url": "https://medium.com/@dkhmelenko/3-technical-skills-every-developer-must-have-2c82445bda95",
+    "excerpt": "And none of them is a programming language"
+  },
+  {
+    "id": "3284ffcb6073",
+    "title": "4 Great But Underrated AWS Services",
+    "subtitle": "And how to utilize them to improve your infrastructure",
+    "date": "2020-10-29",
+    "url": "https://medium.com/@dkhmelenko/4-great-but-underrated-aws-services-3284ffcb6073",
+    "excerpt": "And how to utilize them to improve your infrastructure"
+  },
+  {
+    "id": "44968f9ec3c1",
+    "title": "How to Get Better with Estimations",
+    "subtitle": "A few tips to deliver projects on time",
+    "date": "2020-10-26",
+    "url": "https://medium.com/@dkhmelenko/how-to-get-better-with-estimations-44968f9ec3c1",
+    "excerpt": "A few tips to deliver projects on time"
+  },
+  {
+    "id": "e2390275562b",
+    "title": "Writing Is the Most Undervalued Skill in Software Engineers",
+    "subtitle": "And why you should start working on it right now",
+    "date": "2020-10-15",
+    "url": "https://medium.com/@dkhmelenko/writing-is-the-undervalued-skill-of-software-engineers-e2390275562b",
+    "excerpt": "And why you should start working on it right now"
+  },
+  {
+    "id": "275b1c6238d3",
+    "title": "What Makes a Good Developer Great",
+    "subtitle": "A few steps towards professional growth",
+    "date": "2020-10-03",
+    "url": "https://medium.com/@dkhmelenko/what-makes-a-good-developer-great-275b1c6238d3",
+    "excerpt": "A few steps towards professional growth"
+  },
+  {
+    "id": "afa67621192",
+    "title": "3 Books to Improve Your Coding Skills",
+    "subtitle": "And boost your career prospects",
+    "date": "2020-10-01",
+    "url": "https://medium.com/@dkhmelenko/3-books-to-improve-your-coding-skills-afa67621192",
+    "excerpt": "And boost your career prospects"
+  },
+  {
+    "id": "9d678f99dc9f",
+    "title": "What to Study to Prepare for Solutions Architect Exam",
+    "subtitle": "Or skills to strengthen for building complex systems",
+    "date": "2020-07-28",
+    "url": "https://medium.com/@dkhmelenko/what-to-study-to-prepare-for-solutions-architect-exam-9d678f99dc9f",
+    "excerpt": "Or skills to strengthen for building complex systems"
+  },
+  {
+    "id": "dd237af0ac81",
+    "title": "How we manage UI states in Android",
+    "subtitle": "Dealing with Load - Content - Error states efficiently",
+    "date": "2020-06-29",
+    "url": "https://medium.com/@dkhmelenko/how-we-manage-ui-states-in-android-dd237af0ac81",
+    "excerpt": "Dealing with Load - Content - Error states efficiently"
+  },
+  {
+    "id": "c2b8f25e966d",
+    "title": "3 Reasons Why You Should Consider Going Serverless",
+    "subtitle": "Who needs a server, anyway?",
+    "date": "2020-06-08",
+    "url": "https://medium.com/@dkhmelenko/3-reasons-why-you-should-consider-going-serverless-c2b8f25e966d",
+    "excerpt": "Who needs a server, anyway?"
+  },
+  {
+    "id": "4d51af87f287",
+    "title": "Product Thinking for Software Engineers",
+    "subtitle": "",
+    "date": "2020-03-30",
+    "url": "https://medium.com/@dkhmelenko/product-thinking-for-software-engineers-4d51af87f287",
+    "excerpt": "Product thinking enables us to focus on the product issues and solutions. Applying it in software development can lead to great results."
+  },
+  {
+    "id": "b29cb90c94b4",
+    "title": "Automating your GitHub routine",
+    "subtitle": "",
+    "date": "2019-09-09",
+    "url": "https://medium.com/@dkhmelenko/automating-your-github-routine-b29cb90c94b4",
+    "excerpt": "Like many developers in the realm of Software Engineering, we are using git as our version control system. The most typical git workflow…"
+  },
+  {
+    "id": "82fb45c2ea22",
+    "title": "Open sourcing RxSmartLock",
+    "subtitle": "",
+    "date": "2019-03-11",
+    "url": "https://medium.com/@dkhmelenko/open-sourcing-rxsmartlock-82fb45c2ea22",
+    "excerpt": "In a previous post, we described how RxSmartLock works under the hood. In this blog post, we focus on how to use RxSmartLock."
+  },
+  {
+    "id": "ca33cd2a5ca4",
+    "title": "Making Smart Lock for Passwords Reactive",
+    "subtitle": "",
+    "date": "2019-02-04",
+    "url": "https://medium.com/@dkhmelenko/making-smart-lock-for-passwords-reactive-ca33cd2a5ca4",
+    "excerpt": "SmartLock for passwords is a feature from Google to help users to manage passwords in mobile applications and websites. Once a password is…"
+  },
+  {
+    "id": "6f89c557fefe",
+    "title": "A State of MVVM",
+    "subtitle": "",
+    "date": "2018-09-10",
+    "url": "https://medium.com/@dkhmelenko/a-state-of-mvvm-6f89c557fefe",
+    "excerpt": "Since Google introduced architectural components, developers are trying now to adopt MVVM pattern. ViewModels with LiveData can help…"
+  },
+  {
+    "id": "b7ad450aca05",
+    "title": "360 AnDev Conference: Personal Highlights",
+    "subtitle": "",
+    "date": "2018-08-03",
+    "url": "https://medium.com/@dkhmelenko/360-andev-conference-personal-highlights-b7ad450aca05",
+    "excerpt": "I got the opportunity to participate in 360 AnDev conference in Denver, Colorado. In this article, I would like to share my impressions."
+  },
+  {
+    "id": "78155416f280",
+    "title": "A journey to a smaller APK",
+    "subtitle": "",
+    "date": "2018-05-22",
+    "url": "https://medium.com/@dkhmelenko/a-journey-to-a-smaller-apk-78155416f280",
+    "excerpt": "Once upon a time I interviewed someone for a software engineer position. As a part of the interview process we let the candidate ask us…"
+  },
+  {
+    "id": "5e05b721bf69",
+    "title": "Automated Mobile Localization Process",
+    "subtitle": "",
+    "date": "2018-02-05",
+    "url": "https://medium.com/@dkhmelenko/automated-mobile-localization-process-5e05b721bf69",
+    "excerpt": "People prefer using applications in their native language, therefore localization is an important way to reach more markets and attract…"
+  },
+  {
+    "id": "10811435b6ad",
+    "title": "Git and GitHub usage",
+    "subtitle": "",
+    "date": "2017-05-15",
+    "url": "https://medium.com/@dkhmelenko/git-and-github-usage-10811435b6ad",
+    "excerpt": "At Freeletics we use Git and GitHub on a daily basis as vital tools for all our crucial projects. To help the entire engineering team…"
+  }
+]

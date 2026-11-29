@@ -1,0 +1,14 @@
+---
+title: Articles
+article_archive: true
+permalink: /articles/
+eyebrow: Writing & ideas
+description: "Notes on building reliable software, making engineering decisions, and growing as a developer."
+---
+{% if page.pagination.total_articles > 0 %}
+{% include article-list.html articles=page.article_items %}
+{% include article-pagination.html %}
+{% else %}
+<p>No articles yet. You can find my writing on <a href="https://medium.com/@dkhmelenko">Medium</a>.</p>
+{% endif %}
+<p class="page-note">More writing on <a href="https://medium.com/@dkhmelenko">my Medium profile</a>.</p>

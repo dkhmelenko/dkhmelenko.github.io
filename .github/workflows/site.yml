@@ -1,0 +1,83 @@
+name: Build and publish site
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.event_name == 'pull_request' && github.event.number || 'production' }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Test and build Jekyll
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Test importer
+        run: python3 -m unittest discover -s tests -v
+      - name: Test article pagination with real Jekyll builds
+        run: python3 -m unittest discover -s tests/site -v
+      - name: Build production site
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --strict_front_matter
+      - name: Verify public pages and migration
+        run: python3 scripts/verify_site.py _site
+      - name: Install browser test dependencies
+        run: python3 -m pip install -r tests/browser/requirements.txt
+      - name: Install Chromium
+        run: python3 -m playwright install --with-deps chromium
+      - name: Check desktop/mobile rendering and pagination
+        run: python3 -m unittest discover -s tests/browser -v
+      - name: Upload browser screenshots
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: browser-screenshots-${{ github.event.pull_request.number || github.run_id }}
+          path: test-results/browser/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Upload PR preview
+        if: ${{ github.event_name == 'pull_request' }}
+        uses: actions/upload-artifact@v5
+        with:
+          name: site-preview-${{ github.event.pull_request.number }}
+          path: _site/
+          retention-days: 14
+      - name: Upload Pages artifact
+        if: ${{ github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' && github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
