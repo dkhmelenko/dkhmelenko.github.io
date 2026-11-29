@@ -210,12 +210,24 @@ class SyncTests(unittest.TestCase):
                 self.assertFalse(medium.sync(url, self.data))
                 self.assertEqual(self.data.read_bytes(), before)
 
-    def test_malformed_embedded_html_keeps_valid_cache(self):
+    def test_html_parser_errors_keep_valid_cache(self):
         self.cache()
         original = self.data.read_bytes()
-        with server(feed(item(description='<![foo]>Readable'))) as url:
-            self.assertFalse(medium.sync(url, self.data))
-        self.assertEqual(self.data.read_bytes(), original)
+        malformed = '<![foo]>Readable'
+        original_feed = medium._Text.feed
+        # Newer Python versions accept this as a bogus comment. Inject each
+        # supported parser error to test our fallback, not stdlib strictness.
+        for error in (AssertionError, NotImplementedError):
+            def reject_malformed(parser, value):
+                if value == malformed:
+                    raise error('Malformed declaration')
+                return original_feed(parser, value)
+
+            with self.subTest(error=error.__name__), \
+                    patch.object(medium._Text, 'feed', reject_malformed), \
+                    server(feed(item(description=malformed))) as url:
+                self.assertFalse(medium.sync(url, self.data))
+                self.assertEqual(self.data.read_bytes(), original)
 
     def test_preview_omits_medium_rss_call_to_action(self):
         description = ('<p>A useful introduction.</p><p><a href="https://medium.com/">'
