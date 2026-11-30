@@ -4,16 +4,16 @@ heading: About Dmytro Khmelenko
 permalink: /about/
 eyebrow: Engineer, tech lead & author
 intro: "Designing systems and helping teams turn good ideas into working software."
-description: "Meet Dmytro Khmelenko, a tech lead focused on software architecture, team leadership, AI in software development, and reliable delivery."
+description: "Meet Dmytro Khmelenko, a tech lead focused on software architecture, engineering leadership, AI in software development, and reliable delivery."
 ---
 <div class="about-intro">
 <img src="{{ '/img/profile_sq.jpg' | relative_url }}" alt="Dmytro Khmelenko" width="200" height="200">
 <div markdown="1">
 ## Architecture that works in production
 
-My career started in mobile engineering and grew into backend and cloud systems. After more than 15 years in software development, I care most about architecture that stays understandable as a product grows.
+My career started in mobile engineering and grew into backend and cloud systems. After more than 15 years in software development, I focus on delivering results and designing systems that scale as the product grows.
 
-At [Preply](https://preply.com), I'm responsible for systems in the payments domain and the backend platform. I work on architectural design, reliability, and application security, with close attention to data integrity and the operational impact of technical decisions.
+At [Preply](https://preply.com), I'm responsible for payment systems and the backend platform. I lead technical work across teams, focusing on software architecture, reliability, and application security. My day-to-day work combines protecting data integrity with building the capabilities the business needs to grow.
 </div>
 </div>
 
@@ -21,11 +21,11 @@ At [Preply](https://preply.com), I'm responsible for systems in the payments dom
 
 I set technical direction and organize teams around clear priorities and responsibilities. Design reviews, mentoring, and close work with product teams help turn a plan into software people can use.
 
-I care about steady delivery: breaking down complex work, making tradeoffs explicit, and helping engineers take ownership of their decisions. I stay involved in the code and give people room to develop their own solutions.
+I break down complex work, make tradeoffs explicit, and help engineers take ownership of their decisions. I stay involved in the code and give people room to develop their own solutions.
 
 ## Putting AI and new ideas to work
 
-I use AI throughout design and development. Getting useful results takes context, clear constraints, and careful review, alongside a solid understanding of the system.
+I apply AI to practical engineering problems, including refund automation and fraud prevention in payment systems. I also use it to explore design options and support development, with clear constraints and careful review of its suggestions.
 
 I try new tools and approaches on real problems, and help teams adopt the ones that improve how they work. Writing, teaching, and open-source contributions give me a way to share what I learn and get feedback.
 
