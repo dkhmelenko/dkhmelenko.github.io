@@ -20,12 +20,13 @@ adding business metrics or claiming staff/principal/director titles.
 - Products: existing repository `_posts` metadata, migrated without changing destinations.
 - Existing engineering, consulting, and guidance services: previous `_includes/services.html`.
 
-The About page's concrete examples use the Android app-size case study already
-documented below and the PyConES payment-security session and slides above.
-The PyConES speaker bio also confirms the Preply tech lead role, mentoring,
-and ongoing code improvements. The page does not attribute unverified team,
-business, or reliability metrics to that work. Its visible introduction is
-separate from its page-specific search description.
+The About revision on November 29, 2026 uses the owner's supplied LinkedIn text
+and explicit request to highlight technical leadership, architectural design,
+advanced AI use, innovation, delivery, and organizing teams. It links Preply
+directly and removes conference references from the About narrative. AI use is
+described as part of design and development, with context and validation; no
+specific AI products, production AI systems, or measured outcomes are claimed.
+Its visible introduction is separate from its page-specific search description.
 
 ## Talk dates
 
