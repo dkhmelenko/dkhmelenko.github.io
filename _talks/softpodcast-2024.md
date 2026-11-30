@@ -2,7 +2,6 @@
 title: "Engineering discipline and perseverance"
 event: SoftPodcast
 date: 2024-04-09
-date_label: Published
 recording: https://www.youtube.com/watch?v=tZ_pavoHbHU
 summary: "A conversation about my engineering journey, lessons from Freeletics, Shopify, and Preply, and growing through teaching and knowledge sharing."
 ---

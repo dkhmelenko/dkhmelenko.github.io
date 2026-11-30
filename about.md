@@ -7,7 +7,7 @@ intro: "Designing systems and helping teams turn good ideas into working softwar
 description: "Meet Dmytro Khmelenko, a tech lead focused on software architecture, engineering leadership, AI in software development, and reliable delivery."
 ---
 <div class="about-intro">
-<img src="{{ '/img/profile_sq.jpg' | relative_url }}" alt="Dmytro Khmelenko" width="200" height="200">
+<figure class="about-portrait profile-portrait"><img src="{{ '/img/profile-preview.jpeg' | relative_url }}" alt="Dmytro Khmelenko" width="1000" height="1129"></figure>
 <div markdown="1">
 ## Architecture that works in production
 

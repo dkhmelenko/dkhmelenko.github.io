@@ -1,7 +1,8 @@
 ---
 title: "Securing High-Risk Django Applications: Lessons from the Payment Domain"
 event: PyConES 2026
-date: 2026-11-08
+date: 2026-11-06
+end_date: 2026-11-08
 location: Barcelona, Spain
 event_url: https://pretalx.com/pycones-2026/talk/YMQXEH/
 slides: https://speakerdeck.com/dkhmelenko/securing-django-payments-pycon-spain-2026
