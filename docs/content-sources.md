@@ -30,8 +30,8 @@ Its visible introduction is separate from its page-specific search description.
 
 ## Talk dates
 
-- PyConES, November 8, 2026: official session URL above and own slides.
-- PyCon Italia, May 29, 2026: https://speakerdeck.com/dkhmelenko/securing-high-risk-django-applications-lessons-from-the-payment-domain ; official speaker directory https://2026.pycon.it/en/speakers confirms speaker/title. Exact date comes from author's deck.
+- PyConES, November 6–8, 2026: conference date range supplied by the owner. The session date was previously listed as November 8, based on the official session URL above and own slides.
+- PyCon Italia, May 27–30, 2026: conference date range supplied by the owner. The session date was previously listed as May 29, based on https://speakerdeck.com/dkhmelenko/securing-high-risk-django-applications-lessons-from-the-payment-domain ; official speaker directory https://2026.pycon.it/en/speakers confirms speaker/title.
   Recording: https://www.youtube.com/watch?v=dOeHwtiZsEA . Public YouTube metadata
   confirms the matching talk title, publisher Python Italia, and embedding allowed.
 - PyCon+Web, January 25, 2025: https://www.pyconweb.com/schedule.html ; https://www.pyconweb.com/ . Slides: https://speakerdeck.com/dkhmelenko/securing-python-web-applications . The schedule's client-rendered content is not consistently available to research tools.
@@ -84,10 +84,13 @@ records even when they leave the RSS window.
   https://dou.ua/calendar/50163/ provides the date. Recording:
   https://www.youtube.com/watch?v=2uXjavuOf3A , published July 15, 2024. The
   original-language title is retained alongside the English site description.
+  The archive preview identifies the talk as Ukrainian; language is omitted from
+  the date metadata at the owner's request.
 - SoftPodcast engineering-journey conversation:
   https://www.youtube.com/watch?v=tZ_pavoHbHU . YouTube's public metadata gives
   April 9, 2024 as publication date. The recording date is unspecified and the
-  site labels the date as Published. The spoken-language field is omitted because
+  site displays the date without a Published prefix at the owner's request.
+  The spoken-language field is omitted because
   it was not independently verified from the audio. The description
   and chapter list support the engineering journey, companies, teaching, and
   knowledge-sharing summary.
