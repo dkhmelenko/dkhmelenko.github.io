@@ -31,6 +31,7 @@ Its visible introduction is separate from its page-specific search description.
 ## Talk dates
 
 - PyConES, November 6–8, 2026: conference date range supplied by the owner. The session date was previously listed as November 8, based on the official session URL above and own slides.
+  Recording supplied by the owner: https://www.youtube.com/watch?v=cJqdzx4cF_Q .
 - PyCon Italia, May 27–30, 2026: conference date range supplied by the owner. The session date was previously listed as May 29, based on https://speakerdeck.com/dkhmelenko/securing-high-risk-django-applications-lessons-from-the-payment-domain ; official speaker directory https://2026.pycon.it/en/speakers confirms speaker/title.
   Recording: https://www.youtube.com/watch?v=dOeHwtiZsEA . Public YouTube metadata
   confirms the matching talk title, publisher Python Italia, and embedding allowed.
